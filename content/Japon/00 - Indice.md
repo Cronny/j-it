@@ -4,7 +4,7 @@
 
 - Origen: CDMX (MEX)
 - Destino: Japón (Tokio, Osaka/Kioto, etc.)
-- Temporada objetivo: **Invierno 2026** 🎄❄️
+- Temporada objetivo: **Invierno 2026** 
 - Fechas **en Japón**: **12 – 26 de diciembre de 2026** (15 días, 14 noches)
 - Viajeros: 2 personas
 - ✈️ **Vuelos comprados** (MXN 80,880 por los dos, tarifa Value Plus): ANA directo, sin escalas — **NH179** sale de MEX el **11 dic 06:05** y llega a Narita el **12 dic 11:40**; **NH180** sale de NRT el **26 dic 16:50** y llega a MEX el mismo **26 dic ~14:40**. Detalles en [[Vuelos ANA]].
@@ -12,11 +12,11 @@
 ### Características de la temporada
 - Clima: frío (0–10 °C en promedio), posibilidad de nieve en zonas montañosas
 - Ambiente: iluminaciones navideñas, mercados de temporada
-- Consideración: temporada alta (Navidad + inicio de vacaciones japonesas); reservar con anticipación
+- Consideración: temporada alta (Navidad + inicio de vacaciones japonesas)
 
 ## Navegación
 
-- [[Vuelos ANA]] — boletos comprados, franquicia de equipaje y logística de aeropuerto ✈️
+- [[Vuelos ANA]] — boletos comprados, franquicia de equipaje y logística de aeropuerto ️
 - [[Ciudades y Rutas]] — guía de ciudades con atracciones, transporte y propuestas de ruta
 - [[Itinerario]] — ruta día por día, lugares y tiempos
 - [[Presupuesto]] — vuelos, hospedaje, tren, comida, experiencias
@@ -49,15 +49,15 @@
 - [x] **Kioto 17–21 dic reservado** — Mitsui Garden Kyoto Shijo, 5,503.71 MXN / 4 noches
 - [x] **ALOJAMIENTO COMPLETO** — 14 noches, 29,918.39 MXN (8,082 bajo presupuesto)
 - [x] **Registrar el sorteo del Museo Nintendo — la ventana es SEPTIEMBRE 2026** (3 meses antes; resultados 1 oct). Requiere cuenta Nintendo. Ver [[Museos]]
-- [ ] **Museo Ghibli : venta el 10 nov 2026, 10:00 JST** (= 9 nov, 19:00 CDMX) vía Lawson — se agota en minutos
-- [ ] Reservar boletos clave (teamLab Planets, USJ, Disney, restaurantes populares)
+- [ ] **Museo Ghibli : venta el 10 nov 2026, 10:00 JST** (= 9 nov, 19:00 CDMX) vía Lawson
+- [ ] Reservar boletos clave (teamLab Planets, restaurantes populares)
 - [ ] Reservar y decidir cena *Navidad*
 - [x] Definir conectividad (eSIM o pocket Wi‑Fi)
 - [ ] Verificar requisitos de entrada para pasaporte mexicano
 - [ ] **Registrar Visit Japan Web** (QR de migración y aduanas, ambos viajeros)
 - [x] Estrategia de equipaje — **llegar con 1 maleta, comprar la 2ª en Japón**; sin ta‑q‑bin entre bases
 - [ ]  Plan de compras y trámite tax‑free — ver [[Tiendas a revisar]]
-- [ ] Comprar seguro de viaje
+- [x] Comprar seguro de viaje
 - [ ] Plan de efectivo y tarjetas sin comisiones por FX — ver [[Dinero y Tarjetas]]
 
 ## Planeador de presupuesto
@@ -73,8 +73,8 @@ Estimado en MXN; se refina en la nota dedicada [[Presupuesto]].
 | Traslados aeropuerto   | Taxi al AICM (madrugada) + Skyliner NRT↔Tokio      | Por definir |
 | Actividades            | Atracciones, tours, parques                        | Por definir |
 | Comida                 | Comidas diarias, snacks, bebidas                   | Por definir |
-| Conectividad           | eSIM o pocket Wi‑Fi                                | Por definir |
-| Seguro de viaje        | Médico + cancelación                               | Por definir |
+| Conectividad           | eSIM o pocket Wi‑Fi                                | 2012.1      |
+| Seguro de viaje        | Médico + cancelación                               | 4913.26     |
 | Varios                 | Recuerdos, lockers, contingencias                  | Por definir |
 | Total                  |                                                    |             |
 
@@ -82,9 +82,9 @@ Estimado en MXN; se refina en la nota dedicada [[Presupuesto]].
 
 ## Notas de transporte (desde CDMX)
 
-- ✈️ **Vuelos: resuelto.** ANA **directo** MEX ↔ NRT. Ver [[Vuelos ANA]].
-- 🚄 **Llegada por Narita** (no Haneda): del aeropuerto al centro, **Keisei Skyliner** ¥2,580 en 36–41 min a Nippori/Ueno, o **Narita Express (N'EX)** a Tokyo Station. Detalles en [[Transporte]].
-- 🧳 **Llegar con 1 maleta y volver con 2**. La franquicia ANA es de 4 piezas de 23 kg entre los dos, así que sobra espacio; el límite real son los **23 kg por pieza**. El ta‑q‑bin deja de ser necesario. Ver [[Tiendas a revisar]].
+- **Vuelos: resuelto.** ANA **directo** MEX ↔ NRT. Ver [[Vuelos ANA]].
+- **Llegada por Narita** (no Haneda): del aeropuerto al centro, **Keisei Skyliner** ¥2,580 en 36–41 min a Nippori/Ueno, o **Narita Express (N'EX)** a Tokyo Station. Detalles en [[Transporte]].
+- **Llegar con 1 maleta y volver con 2**. La franquicia ANA es de 4 piezas de 23 kg entre los dos, así que sobra espacio; el límite real son los **23 kg por pieza**. El ta‑q‑bin deja de ser necesario. Ver [[Tiendas a revisar]].
 - JR Pass: Los aumentos de 2023 cambiaron la ecuación; para 7–10 días, a veces conviene más comprar tramos sueltos de Shinkansen. Evalúa en [[Transporte]].
 - Tarjetas IC: Suica/PASMO funcionan en la mayoría de ciudades y se pueden añadir a Apple/Google Wallet; útiles para metro, buses y tiendas.
 
@@ -106,5 +106,3 @@ Estimado en MXN; se refina en la nota dedicada [[Presupuesto]].
 - JR-West (ICOCA/pases Kansai): <https://www.westjr.co.jp/global/en/>
 
 ---
-
-## Notas
