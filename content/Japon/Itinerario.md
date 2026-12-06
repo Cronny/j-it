@@ -125,7 +125,7 @@
 ![[Pasted image 20260906152209.png]]
 ### Día 8 — Sábado 19 dic · Arashiyama + Norte
 **Verificado:** 
-- [ ] **Pendiente:** Revisar Kinkaku ji esta muy lejos
+- [x] **Pendiente:** Revisar Kinkaku ji esta muy lejos
 - Bosque de bambú temprano (menos turistas en invierno).
 - Tenryū‑ji y puente Togetsukyō.
 - Kinkaku‑ji (Pabellón Dorado) por la tarde.
@@ -143,19 +143,19 @@
 - **Lo que cuesta esta decisión: se cae Nara.**
 ### Día 10 — Lunes 21 dic · Kioto → Osaka
 **Verificado:** 
-- [ ] 
-- Traslado a Osaka. Desde Shijō‑Karasuma conviene **Hankyu** (Karasuma → Osaka‑Umeda) o **Keihan** desde Gion‑Shijō (→ Yodoyabashi, luego 2 paradas de Midosuji a Shinsaibashi). 🧳 Con 1 maleta no hace falta ta‑q‑bin.
+- [x] 
+- Traslado a Osaka. Desde Shijō‑Karasuma conviene **Hankyu** (Karasuma → Osaka‑Umeda)
+- Hankyu Osaka a Dotonbori
 - **Cross Hotel Osaka** — a 30 seg de Dotonbori. Ver [[Hoteles]].
 - Dotonbori y Namba (nocturno y comida callejera).
 - **Iluminación**: Festival of the Light en Midosuji y Dotonbori.
 ### Día 11 — Martes 22 dic · Osaka ciudad
 **Verificado:** 
-- [ ] 
-- Castillo de Osaka y parque (ambiente tranquilo invernal).
-- Umeda Sky Building (mirador con vistas de la ciudad iluminada).
-- Mercado Kuromon.
+- [x] 
+- **09:00am** Castillo de Osaka y parque (ambiente tranquilo invernal).
+- Umeda Sky Building (mirador con vistas de la ciudad iluminada, ***Revisar iluminaciones***).
+- Mercado Kuromon (cierra **17:00pm**)
 - **Comprar aquí la maleta extra** — Don Quijote de Dotonbori, ¥5,000–15,000. Para este punto ya cargan compras de Kioto y Osaka, y solo queda un traslado. Ver [[Tiendas a revisar]].
-- **Iluminación**: Umeda Sky Building tiene decoraciones navideñas espectaculares.
 ### Día 12 — Miércoles 23 dic · Hiroshima, USJ o Kobe/Himeji (elige 1)
 **Verificado:** 
 - [ ] 
@@ -169,13 +169,12 @@
 	- Regreso ~18:00–19:00; en Osaka ~20:30.
 	- ~**¥20,000–22,000 por persona** ida y vuelta en Nozomi (~4,600 MXN por los dos, solo el tren). Con **Hikari/Sakura** (~1 h 40) sale algo menos y sí lo cubriría un JR Pass, pero **un solo redondo no rentabiliza el pase**.
 	- Sin Miyajima, el día se vuelve holgado y pueden volver a Osaka a las 16:00 con tarde libre.
-- **Opción B**: Universal Studios Japan, día completo. Evento navideño, árbol gigante y desfile. Espera multitudes.
-- **Opción C**: Kobe (Kitano, puerto y **Luminarie**) o Himeji (castillo).
+- **Opción B**: Kobe (Kitano, puerto y **Luminarie**) o Himeji (castillo).
 -  **La decisión honesta**: Hiroshima se lleva el día entero y ~5,000 MXN de tren por los dos, y sacrifica **USJ y el Luminarie a la vez**. Si el memorial es de los "no me lo puedo perder", vale cada peso; si es curiosidad, Kobe da más por mucho menos.
 -  **Variante con pernocta** (para Miyajima sin reloj): dormir en Hiroshima el 23 y el 24 tomar el Shinkansen **Hiroshima → Tokio directo** (~4 h). Contra: llegan a Tokio ya entrada la tarde de Nochebuena, con maletas y sin margen para nada más.
 ### Día 13 — Jueves 24 dic · Osaka → Tokio (Nochebuena)
 **Verificado:** 
-- [ ] 
+- [x] 
 - Shinkansen de regreso a Tokio desde Shin‑Osaka (~16 min en Midosuji desde Namba).
 - **El único tramo con dos maletas.** Dos opciones:
 	- **Mandar la maleta nueva por ta‑q‑bin el Día 12 (23 dic)** desde recepción del Cross Hotel al Mitsui Garden Ueno — llega el 24, ~¥2,500. Necesitan nombre, dirección en japonés, teléfono del hotel destino y fecha de check‑in.
@@ -184,19 +183,21 @@
 - **Arranca el bloque de compras.** Llegan a Tokyo Station: los **niveles subterráneos** (Pokémon, Ghibli, Harry Potter, Character Street) están ahí mismo, y Ginza queda a la mano. Ver [[Tiendas a revisar]].
 - Si el Día 4 se fue en teamLab, la iluminación de **Marunouchi Naka‑dori** se ve perfecto esta noche — Nochebuena es la mejor noche posible para verla.
 - **Nochebuena en Japón**: Tradición de cena romántica y pastel navideño. Reserva restaurante con anticipación si deseas celebrar.
+#### Nochebuena (Pendiente elegir)
+- Sushi Koshikawa 
+- HALAL WAGYU RAMEN & BEEF CUTLET SHUNPUDOU
+- Ebisu Sushi Hatsume (Solo 2 horas de comer, Menu raro)
+- Nakajima (Por tiempos, 4.1)
+- Sushi Dokoro Isseki Sanchou 
 
 ### Día 14 — Viernes 25 dic · Tokio libre o excursión (Navidad 🎅)
 **Verificado:** 
-- [ ] 
+- [x] 
 -  **El único día completo de compras del viaje.** Las tiendas **abren normal**: Navidad no es feriado en Japón. Ikebukuro, Shinjuku, Shibuya, Shimokitazawa.
-- **Ojo con la doble asignación**: este día compite con Disney y con recuperar reservas fallidas. Si las compras importan, no le carguen también un parque.
-- **Colchón de museos**: si alguna reserva no salió, este es el único día para recuperarla.
-	- teamLab sí funciona como recuperación: abre todos los días y suele tener horarios de última hora.
 - **Navidad en Japón**: No es feriado oficial; tiendas y atracciones abren normal. Ambiente festivo pero no religioso.
 ### Día 15 — Sábado 26 dic · Salida ✈️
 **Verificado:** 
-- [ ] 
-- ⚠️ **El 26 NO es día de compras.** El check‑out del hotel es a las **11:00** y el comercio japonés abre entre 10:00 y 11:00: la ventana real es prácticamente nula. Dejen la mañana para **cerrar y pesar maletas**, no para salir a comprar.
+- [x] 
 - **11:00**: check‑out y salida. Skyliner desde Ueno/Nippori (36–41 min).
 - **12:30–13:00**: llegar a **Narita Terminal 1**.
 - ⚠️ **Trámite de reembolso tax‑free ANTES de documentar maletas** (sistema nuevo desde nov 2026: pagas el IVA en tienda y te lo reembolsan al salir). Las compras deben estar **accesibles** por si aduanas las revisa. Suma 30–45 min. Ver [[Vuelos ANA]].
