@@ -37,10 +37,10 @@
 
 | Experiencia | Antelación recomendada | Canal |
 |---|---|---|
-| Ghibli Museum (Mitaka) | 1–2 meses | Lawson Tickets (JP) / agencias autorizadas |
-| **Museo Nintendo (Uji, Kioto)** | 2–3 meses (lotería mensual) | Cuenta Nintendo → sorteo en sitio oficial |
+| ~~Ghibli Museum (Mitaka)~~ | ❌ sin boletos | — |
+| **Museo Nintendo (Uji, Kioto)** | ✅ Comprado — dom 20 dic, 14:00〜14:30 | — |
 | Ghibli Park (Aichi) | 1–2 meses | Sistema oficial y loterías |
-| teamLab Planets/Toyosu | Semanas | Sitio oficial; horarios nocturnos populares |
+| teamLab Planets/Toyosu | ✅ Comprado — mar 15 dic, 08:00 | — |
 | Universal Studios Japan | Semanas | Express Pass (limitado), boletos en sitio oficial |
 | Tokyo Disney / DisneySea | Semanas | Calendario de tickets oficiales |
 | Hoteles (los 4 bloques) | Ya — ver [[Hoteles]] | Booking / Agoda / sitio directo |
@@ -77,7 +77,7 @@ Museo abierto en octubre de 2024 en la antigua planta Uji de Nintendo. Combina m
 - No requiere reserva aparte, pero **depende de tener boleto de entrada al museo**.
 - **Bonus Stage**: tienda oficial con mercancía exclusiva del museo (no se vende en otras tiendas Nintendo).
 
-> 💡 Si el sorteo no sale, plan B en la zona: casas de té de Uji (matcha caliente, postres) y Byōdō‑in — el día no se pierde.
+> ✅ **Boletos comprados: dom 20 dic, entrada 14:00〜14:30.** Como la entrada es después de mediodía, Hatena Burger funciona mejor como merienda; coman ligero en Uji antes.
 
 ## Plataformas y herramientas
 
@@ -106,9 +106,9 @@ Museo abierto en octubre de 2024 en la antigua planta Uji de Nintendo. Combina m
 
 ## Reservas prioritarias (Invierno 2026)
 
-1. **Ghibli Museum / Park** (cuando se definan fechas exactas) — vigilar apertura mensual.
-2. **Museo Nintendo (Uji)** — lotería mensual; aplicar en cuanto abra la ventana de diciembre (~sep 2026). Evitar martes.
-3. **teamLab** (slot nocturno preferido) — 2–3 semanas antes.
+1. ~~**Ghibli Museum**~~ — ❌ no se consiguieron boletos.
+2. ~~**Museo Nintendo (Uji)**~~ — ✅ comprado: dom 20 dic, 14:00〜14:30.
+3. ~~**teamLab Planets**~~ — ✅ comprado: mar 15 dic, 08:00.
 4. ~~Ryokan~~ — **descartado**: el Día 5 es Nikkō de día y no queda noche donde meterlo; además el onsen comunal no es usable con tatuajes grandes. Ver [[Hoteles]].
 5. **Cena Nochebuena (24 dic)** — reservar 2–4 semanas antes; opciones:
    - Restaurante japonés elegante
@@ -126,8 +126,9 @@ Museo abierto en octubre de 2024 en la antigua planta Uji de Nintendo. Combina m
 ## Checklist (Invierno 2026)
 
 - [ ] Lista de experiencias que sí o sí requieren reserva
-- [ ] Ventanas de compra para Ghibli/teamLab/Disney/USJ
-- [ ] **Crear cuenta Nintendo y aplicar a la lotería del Museo Nintendo** (ventana ~sep 2026)
+- [ ] Ventanas de compra para Disney/USJ
+- [x] **Museo Nintendo** — ✅ comprado (dom 20 dic, 14:00〜14:30)
+- [x] **teamLab Planets** — ✅ comprado (mar 15 dic, 08:00)
 - [ ] Restaurantes objetivo (3–5), horario y rango de precio
 - [ ] **Reserva cena Nochebuena (24 dic)** — prioridad alta
 - [ ] Probar nabe/oden/sukiyaki al menos una vez

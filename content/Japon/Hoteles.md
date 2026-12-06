@@ -60,7 +60,7 @@ Promedio real: **2,137 MXN/noche** para los dos.
 | **Incluye** | ✅ Desayuno occidental gratis, ~06:45–09:15 |
 | **Ubicación** | ~8 min a pie de Keisei Ueno (terminal del Skyliner) |
 
-- 🌅 El desayuno de las 06:45 cubre los dos arranques tempranos: **Ghibli 10:00 en Mitaka (Día 3)** y **Nikkō antes de las 08:00 (Día 5)**.
+- 🌅 El desayuno de las 06:45 cubre los dos arranques tempranos: **teamLab Planets a las 08:00 (Día 4)** y **Nikkō antes de las 08:00 (Día 5)**.
 - 📌 Pendiente: escribir al hotel pidiendo **piso alto** (Expedia pasa peor las peticiones — mejor contactarlos directo).
 
 ---

@@ -8,7 +8,7 @@
 - **Alojamiento completo** — 4 hoteles, 29,918.39 MXN. Ver [[Hoteles]]:
 	- Días 1–5: **Hotel Sardonyx Ueno** (Tokio) · Días 6–9: **Mitsui Garden Kyoto Shijo** · Días 10–12: **Cross Hotel Osaka** · Días 13–15: **Mitsui Garden Ueno** (Tokio)
 - **Vuelos** ✈️ (ver [[Vuelos ANA]]):
-	- **Ida**: ANA **NH179**, sale de **MEX el vie 11 dic 06:05** → llega a **Narita el sáb 12 dic 11:40**.
+	- **Ida**: ANA **NH179**, sale de **MEX el vie 11 dic 06:15** → llega a **Narita el sáb 12 dic 11:40**.
 	- **Regreso**: ANA **NH180**, sale de **Narita el sáb 26 dic 16:50** → llega a **MEX el mismo 26 dic ~14:40**.
 - **Temporada**: Invierno (temperaturas entre 0–10 °C)
 - **Clima esperado**: Frío seco, posible nieve en montañas; días cortos (oscurece ~17:00)
@@ -40,10 +40,10 @@
 ### Día 0 — Viernes 11 dic · Traslado CDMX → Tokio ✈️
 **Verificado:** 
 - [x] 
-- **Madrugada**: salir de casa ~02:30.
-- **03:10–03:30**: llegar al **AICM Terminal 1**. Mostrador ANA cierra a las **05:00** (límite duro).
+- **Madrugada**: salir de casa ~02:45.
+- **03:25–03:45**: llegar al **AICM Terminal 1**. Mostrador ANA cierra a las **05:15** (60 min antes; límite duro).
 - Documentar maletas (~20–30 min).
-- **06:00**: despega **NH179**. Vuelo de ~14 h 35 min, sin escalas.
+- **06:15**: despega **NH179**. Vuelo de ~14 h 35 min, sin escalas.
 - Se cruza la línea internacional de cambio de fecha: aterrizas el **día siguiente**.
 - **Tip**: duerme las primeras horas del vuelo (ya vienes desvelado) y mantente despierto en la segunda mitad.
 
@@ -52,7 +52,7 @@
 - [x] 
 - **11:40**: aterrizaje en **Narita (NRT) Terminal 1**.
 - Migración y aduanas con el **QR de Visit Japan Web** (registrarlo antes de volar). Recoger equipaje. ~1 h.
-- Adquirir/activar eSIM o pocket Wi‑Fi.
+- Activar la **eSIM de Holafly** (ya contratada; instalarla en México antes de salir y solo encender los datos al aterrizar).
 - Cargar tarjeta IC (Suica/PASMO).
 - Traslado al hotel: **Keisei Skyliner** (¥2,580, 36–41 min a Nippori/Ueno, andén en B1 de la T1) o **Narita Express** a Tokyo Station. Alternativa económica: Access Express (¥1,280, ~65 min).
 - **Hotel Sardonyx Ueno** (~8 min a pie de Keisei Ueno). Llegada **~14:30**; si el check‑in es a las 15:00, dejan maletas y comen algo. Ver [[Hoteles]].
@@ -69,32 +69,29 @@
 - Opcional: Ameya‑Yokochō (decoraciones de temporada).
 - **Invierno tip**: Mercado navideño alemán en Hibiya Park (cerca de Ginza); abre en diciembre.
 ![[Pasted image 20260419191611.png]]
-### Día 3 — Lunes 14 dic · Museo Ghibli + Shibuya/Shinjuku
+### Día 3 — Lunes 14 dic · Mañana libre + Shibuya/Shinjuku
 **Verificado:** 
 - [x] 
-- **06:45–09:15**: desayuno gratis en el hotel — aprovéchenlo, hoy se arranca temprano.
-- **10:00 — Museo Ghibli (Mitaka)**  *boleto con día y hora fijos*. ~2 h. Chuo Line desde Shinjuku (~20 min) + bus comunitario o 15 min a pie desde la estación Mitaka.
-	- **Por qué el lunes**: el museo **cierra los martes** (adiós Día 4) y entra en **receso de invierno a finales de diciembre**, así que el Día 14 (25 dic) es demasiado arriesgado para apostarle.
-	- Venta: **10 nov 2026, 10:00 JST**, vía Lawson Ticket. Se agota en minutos — ver estrategia en [[Museos]].
-- 12:30 — Comida en **Kichijōji** y paseo por el parque **Inokashira** (el museo está en su borde sur).
+- **06:45–09:15**: desayuno gratis en el hotel.
+- **~09:30–13:30 — 🆓 Tiempo libre**.
 - 14:00 — **Santuario Meiji** y Yoyogi; Harajuku queda justo de paso entre Shinjuku y Shibuya.
 - 16:00 — Cruce de Shibuya y Hachikō.
 - 16:30 — **Shibuya Sky** al atardecer (en diciembre el sol se mete ~16:30; se ve día y noche en la misma visita).
 - **Iluminaciones** de regreso: Omotesando (Blue Cave) y Shinjuku Terrace City.
 - Opcional para cerrar la noche: mercado navideño alemán de **Roppongi Hills** e iluminación de Keyakizaka (~10 min desde Omotesando). Si les queda cuerda, el **Mori Art Museum** está ahí mismo y abre hasta ~22:00.
--  **Lo que se sacrifica**: el mirador gratuito del Gobierno Metropolitano. Es redundante con Shibuya Sky y con Ghibli en la mañana ya no cabe.
 ![[Pasted image 20260419200053.png]]
-### Día 4 — Martes 15 dic · Akihabara + Ginza/Marunouchi + teamLab Planets
+### Día 4 — Martes 15 dic · teamLab Planets + Ginza/Marunouchi + Akihabara
 **Verificado:** 
-- [ ]  **PENDIENTE** Revisar horarios de teamlab (cambiar a mañana)
-- **Mañana**: Akihabara (electrónica, arcades, cafés temáticos).
-- 12:00 — **Palacio Imperial**, jardines Higashi‑Gyoen. **Cierran lunes y viernes**; el martes está bien. ~9:00–16:00 en horario de invierno (confirmar).
-- 14:00 — **Ginza** (Uniqlo, Ginza Six) y Marunouchi.
-- **17:00 — teamLab Planets (Toyosu)** *boleto con hora fija*. Calcula **1.5–2.5 h**. Yurakucho Line desde Ginza‑itchōme hasta Toyosu (~10 min) + Yurikamome una parada a Shin‑Toyosu.
-	- Al durar la mitad que Borderless, **no obliga a sacrificar Ginza**: el día entra completo.
+- [x] teamLab Planets ✅ boletos comprados para las **08:00**
+- **06:45**: desayuno rápido en el hotel y salir **~07:15**. Ueno → Shin‑Toyosu son ~35–40 min (Ginza Line a Ginza, Yurakucho Line desde Ginza‑itchōme a Toyosu, Yurikamome una parada a Shin‑Toyosu).
+- **08:00 — teamLab Planets (Toyosu)** ✅ *boleto con hora fija*. Calcula **1.5–2.5 h**; salen ~10:00–10:30.
+	- Primera franja del día: menos gente y fotos más limpias.
 	- **Se recorre descalzo, con agua tibia hasta la rodilla.** Guardan zapatos en locker; hay shorts de préstamo. **Lleven pantalón que se enrolle fácil** (nada de jeans ajustados) y eviten falda: hay pisos espejo. El agua está climatizada, el problema del invierno es la salida — traigan calcetines de repuesto.
 	- Se seca rápido, pero no lleven nada que no quieran mojar.
-- **Noche, de regreso**: iluminación de **Marunouchi Naka‑dori** y el árbol gigante frente a Tokyo Station (Toyosu → Tokyo Station son ~15 min).
+- 11:00 — **Ginza** (Uniqlo, Ginza Six); queda de paso de regreso desde Toyosu (~15 min).
+- 13:00 — **Palacio Imperial**, jardines Higashi‑Gyoen. **Cierran lunes y viernes**; el martes está bien. ~9:00–16:00 en horario de invierno (confirmar). Marunouchi está al lado.
+- **Tarde/noche**: **Akihabara** (electrónica, arcades, cafés temáticos) — abre hasta tarde y queda a 2 paradas de Ueno.
+- De camino, al anochecer: iluminación de **Marunouchi Naka‑dori** y el árbol gigante frente a Tokyo Station.
 ![[Pasted image 20260419203131.png]]
 ### Día 5 — Miércoles 16 dic · Nikkō (excursión) ⛩️
 **Verificado:** 
@@ -133,19 +130,17 @@
 - Tenryū‑ji y puente Togetsukyō.
 - Kinkaku‑ji (Pabellón Dorado) por la tarde.
 - **Si nieva**: Kinkaku‑ji cubierto de nieve es una postal icónica; llega temprano.
-### Día 9 — Domingo 20 dic · Sur de Kioto: Fushimi Inari + Museo Nintendo (Uji)
+### Día 9 — Domingo 20 dic · Sur de Kioto: Fushimi Inari + Uji + Museo Nintendo
 **Verificado:** 
-- [ ] 
+- [x] Museo Nintendo ✅ boletos comprados: **entrada 14:00〜14:30**
 - El Museo Nintendo está en **Ogura, Uji**, sobre la misma **JR Nara Line** que Fushimi Inari y Byōdō‑in: los tres caben en un día sin trasbordos raros.
 - 07:30 — **Fushimi Inari** temprano (gratis, 24 h; a esa hora está casi vacío y con niebla invernal).
-- 11:00 — JR Nara Line a **Ogura** (~25 min desde Inari, con cambio en Uji o directo según el tren).
-- **12:00 — Museo Nintendo**,  *entrada por sorteo, con hora fija*. ~2–3 h. Cierra **martes**; el domingo 20 está bien.
-	- **Lo más urgente de toda la planeación**: el acceso es por **sorteo que se aplica con 3 meses de anticipación**. Para diciembre 2026 hay que registrarse **durante septiembre de 2026**, con resultados el **1 de octubre**. Requiere cuenta Nintendo gratuita.
-	- Al aplicar puedes pedir **hasta 3 combinaciones de fecha/hora**: pide **dom 20 dic** y **lun 21 dic** (ver abajo) para duplicar las probabilidades.
-	- Si no sale: se liberan cancelaciones ~2 semanas después de los resultados y hasta 2 meses antes de la fecha. Ver [[Museos]].
-- 15:30 — **Byōdō‑in** y calle del té de **Uji**: matcha caliente en casa de té tradicional ☕.
-- **Lo que cuesta esta decisión: se cae Nara.** Si Nara les importa más que Nintendo, intercámbienlos — pero sepan que el museo ya no entra en ningún otro día del Kansai.
-- **Plan B si el sorteo da lunes 21**: hacer el museo el Día 10. Uji está sobre el eje Kioto→Osaka (Keihan Uji Line → Chūshojima → Yodoyabashi), así que se puede hacer check‑out, mandar maletas por ta‑q‑bin, visitar el museo y llegar a Osaka por la tarde. Ese día el Día 9 queda libre para **Nara**, y no se pierde nada.
+- 10:30 — JR Nara Line a **Uji** (~20 min desde Inari).
+- 11:00 — **Byōdō‑in** y calle del té de **Uji**: matcha caliente en casa de té tradicional ☕. Comida ligera en Uji.
+- 13:30 — JR Uji → **JR Ogura** (una parada, ~5 min) y ~8 min a pie al museo. Lleguen con margen.
+- **14:00〜14:30 — Museo Nintendo** ✅ *ventana de entrada fija*. ~2–3 h; salen ~16:30–17:00. Cierra **martes**; el domingo 20 está bien.
+	- **Hatena Burger** dentro del museo: como la entrada es a las 14:00, mejor como merienda que como comida.
+- **Lo que cuesta esta decisión: se cae Nara.**
 ### Día 10 — Lunes 21 dic · Kioto → Osaka
 **Verificado:** 
 - [ ] 
@@ -206,7 +201,7 @@
 - **12:30–13:00**: llegar a **Narita Terminal 1**.
 - ⚠️ **Trámite de reembolso tax‑free ANTES de documentar maletas** (sistema nuevo desde nov 2026: pagas el IVA en tienda y te lo reembolsan al salir). Las compras deben estar **accesibles** por si aduanas las revisa. Suma 30–45 min. Ver [[Vuelos ANA]].
 - **15:50**: cierra el mostrador de ANA (límite duro).
-- Devolución de pocket Wi‑Fi y gastar el saldo de la tarjeta IC en el konbini del aeropuerto.
+- Gastar el saldo de la tarjeta IC en el konbini del aeropuerto (la eSIM Holafly no se devuelve).
 - **16:50**: despega **NH180**. Llegada a CDMX el **mismo 26 dic ~14:40**.
 - ✈️ **Nota**: sábado posterior a Navidad; Narita va a estar muy concurrido. Los tiempos de arriba son mínimos, no holgados.
 - 😴 **Después**: el jet lag de regreso pega más fuerte. Considera no agendar nada el domingo 27.

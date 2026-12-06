@@ -35,7 +35,7 @@
 
 - Pasaporte mexicano vigente (≥ 6 meses).
 - Copias digitales y físicas de reservas (vuelos/alojamiento/boletos especiales).
-- Seguro de viaje (póliza y contactos).
+- Seguro de viaje **IATI** (póliza y contactos).
 - Tarjetas bancarias + tarjeta de débito global.
 - Identificaciones adicionales (INE si aplica).
 - Itinerario impreso corto con direcciones clave.
@@ -48,7 +48,7 @@
 - Cables (USB-C / Lightning / USB-A).
 - Auriculares.
 - Cámara (opcional) + baterías/memoria.
-- eSIM instalada o pocket Wi‑Fi (con cargador propio).
+- **eSIM Holafly** instalada (QR guardado por si hay que reinstalar).
 
 ## Higiene y cuidado personal
 
@@ -121,8 +121,8 @@ Japón en invierno tiene un contraste marcado: afuera hace frío (0–10 °C), p
 
 - [ ] Revisar pronóstico del clima para 12–26 diciembre.
 - [ ] Confirmar adaptadores y voltaje de dispositivos.
-- [ ] Instalar eSIM / plan de datos.
-- [ ] Copias de pasaporte y póliza de seguro en nube.
+- [ ] Instalar **eSIM Holafly** en ambos teléfonos (antes de salir, con Wi‑Fi).
+- [ ] Copias de pasaporte y póliza **IATI** en nube.
 - [ ] Descargar apps clave (Google Maps offline, Japan Transit Planner, traducción).
 - [ ] Revisar días de lavandería planeados (reduce ropa necesaria).
 - [ ] **Empacar capas térmicas** (o planear compra en Uniqlo al llegar).

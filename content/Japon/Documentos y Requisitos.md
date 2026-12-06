@@ -21,6 +21,7 @@ Trámite en línea **gratuito** que genera el **QR unificado de migración y adu
 
 ## Seguro de viaje
 
+- ✅ **Contratado con IATI** (ambos viajeros).
 - Recomendado: cobertura médica, cancelación y equipaje.
 - Lleva póliza y teléfonos de emergencia impresos y en digital.
 
@@ -37,7 +38,7 @@ Trámite en línea **gratuito** que genera el **QR unificado de migración y adu
 - Entrega de huellas digitales y foto en migración.
 - **Dirección del alojamiento**: tenla a mano; es el dato que más se pide.
 - Recoger las maletas documentadas. Calcular ~1 h desde el aterrizaje hasta salir a la sala de llegadas.
-- Ya del lado público: activar eSIM, cargar la tarjeta IC y tomar el **Keisei Skyliner** (andén en B1 de la T1). Ver [[Transporte]].
+- Ya del lado público: encender datos de la **eSIM Holafly**, cargar la tarjeta IC y tomar el **Keisei Skyliner** (andén en B1 de la T1). Ver [[Transporte]].
 
 ## Checklist documental
 
@@ -46,7 +47,7 @@ Trámite en línea **gratuito** que genera el **QR unificado de migración y adu
 - [x] **Boletos de regreso/salida de Japón** — ✅ NH180 del 26 dic; es justo el comprobante que migración puede pedir
 - [ ] **Visit Japan Web registrado** (ambos viajeros) y QR guardados como captura
 - [ ] Comprobantes de fondos/fondos disponibles
-- [ ] Seguro de viaje con cobertura médica
+- [x] Seguro de viaje con cobertura médica — ✅ IATI
 - [ ] Copia digital y física de la confirmación del vuelo (localizador ANA)
 - [ ] Visa americana vigente como respaldo (no requerida para este itinerario directo)
 

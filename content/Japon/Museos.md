@@ -1,13 +1,13 @@
 # Museos elegidos — reservas y logística 🎟️
 
-> Los 5 museos que sí queremos, con su día en el [[Itinerario]], su ventana de compra y sus trampas.
+> Los museos que sí van, con su día en el [[Itinerario]], su ventana de compra y sus trampas.
 > Para el catálogo amplio de opciones ver [[Museos Relevantes]]; para boletos de parques y miradores, [[Actividades y Boletos]].
 
 ## Estado
 
-- [ ] **Nintendo** (Uji) — Día 9, dom 20 dic · 🚨 **sorteo: registrarse en SEPTIEMBRE 2026**
-- [ ] **Ghibli** (Mitaka) — Día 3, lun 14 dic · venta 10 nov 2026, 10:00 JST
-- [ ] **teamLab Planets** (Toyosu) — Día 4, mar 15 dic · reservar 3–4 semanas antes
+- [x] **Nintendo** (Uji) — Día 9, dom 20 dic · ✅ **boletos comprados, entrada 14:00〜14:30**
+- [x] **teamLab Planets** (Toyosu) — Día 4, mar 15 dic · ✅ **boletos comprados, 08:00**
+- ❌ ~~**Ghibli** (Mitaka)~~ — no se consiguieron boletos. La mañana del Día 3 queda libre.
 - [x] **Nacional de Tokio** (Ueno) — Día 2, dom 13 dic · sin reserva
 - [ ] **Memorial de la Paz** (Hiroshima) — Día 12, mié 23 dic · sin reserva; lo que se reserva es el Shinkansen
 
@@ -15,9 +15,8 @@
 
 | Museo                    | Día             | Ubicación                              | Cierra                                     | Duración  | Precio aprox.      | Cómo se consigue                     |
 | ------------------------ | --------------- | -------------------------------------- | ------------------------------------------ | --------- | ------------------ | ------------------------------------ |
-| Nintendo Museum          | 9 (dom 20 dic)  | Ogura, Uji (JR Nara Line / Kintetsu)   | **Martes**, y 30 dic–3 ene                 | 2–3 h     | ¥3,300 adulto      | **Sorteo**, 3 meses antes            |
-| Ghibli Museum            | 3 (lun 14 dic)  | Mitaka (Chuo Line)                     | **Martes** + receso de invierno fin de dic | ~2 h      | ¥1,000 adulto      | Lawson Ticket, día 10 del mes previo |
-| teamLab Planets          | 4 (mar 15 dic)  | Toyosu (Shin‑Toyosu, Yurikamome)       | Días sueltos al mes                        | 1.5–2.5 h | ~¥3,800            | Web oficial, franja horaria          |
+| Nintendo Museum          | 9 (dom 20 dic) **14:00〜14:30** | Ogura, Uji (JR Nara Line / Kintetsu)   | **Martes**, y 30 dic–3 ene                 | 2–3 h     | ¥3,300 adulto      | ✅ Comprado                          |
+| teamLab Planets          | 4 (mar 15 dic) **08:00** | Toyosu (Shin‑Toyosu, Yurikamome)       | Días sueltos al mes                        | 1.5–2.5 h | ~¥3,800            | ✅ Comprado                          |
 | Museo Nacional de Tokio  | 2 (dom 13 dic)  | Parque Ueno                            | **Lunes** + cierre de fin de año           | 2.5–4 h   | ~¥1,000 permanente | Taquilla                             |
 | Museo Memorial de la Paz | 12 (mié 23 dic) | Hiroshima (tranvía a Genbaku‑Dome‑mae) | 30 dic–1 ene                               | 1.5–2 h   | ~¥200              | Taquilla                             |
 
@@ -25,7 +24,11 @@
 
 ---
 
-## 🚨 Nintendo Museum — lo único urgente ahora
+## 🎮 Nintendo Museum — ✅ boletos comprados
+
+> ✅ **Dom 20 dic, entrada 14:00〜14:30.** Llevar boleto digital e identificación. El plan del día (Fushimi Inari → Uji → museo) está en el [[Itinerario]], Día 9.
+>
+> *Lo de abajo queda como referencia de cómo se consiguió.*
 
 **El sorteo es la única puerta de entrada y se aplica con 3 meses de anticipación.** Para una visita en **diciembre 2026**, el registro corre **durante septiembre de 2026** y los resultados salen el **1 de octubre**.
 
@@ -49,7 +52,9 @@ Si no sale:
 
 ---
 
-## 🎬 Ghibli Museum — la lotería del 10 de noviembre
+## 🎬 Ghibli Museum — ❌ sin boletos
+
+> ❌ **No se consiguieron boletos.** El museo sale del plan; la mañana del Día 3 (lun 14 dic) queda como **tiempo libre**. No comprar en reventa (el museo los cancela). Lo de abajo queda solo como referencia.
 
 - Los boletos del mes salen a la venta el **día 10 del mes anterior a las 10:00 JST** (= **10 nov 2026** para nuestra visita del 14 dic). En CDMX eso es a las **19:00 del lunes 9 de noviembre** (JST = UTC+9, CDMX = UTC−6 todo el año desde que México eliminó el horario de verano).
 - Se venden por **Lawson Ticket**. Son de **día y hora fijos**, intransferibles, y piden identificación al entrar.
@@ -62,9 +67,9 @@ Si no sale:
 
 ## 🌌 teamLab Planets (Toyosu) — el elegido
 
-Es **Planets**, no Borderless. Va en el **Día 4** por la tarde.
+Es **Planets**, no Borderless. ✅ **Boletos comprados: mar 15 dic, 08:00** (Día 4, a primera hora).
 
-**Cómo llegar**: Yurakucho Line desde Ginza‑itchōme hasta **Toyosu** (~10 min), luego **Yurikamome** una parada hasta **Shin‑Toyosu**. Puerta a puerta desde Ginza, ~20 min.
+**Cómo llegar**: desde el hotel en Ueno, ~35–40 min (salir ~07:15). Ginza Line a Ginza, Yurakucho Line desde Ginza‑itchōme hasta **Toyosu** (~10 min), luego **Yurikamome** una parada hasta **Shin‑Toyosu**. Puerta a puerta desde Ginza, ~20 min.
 
 **Lo que hay que saber antes de entrar** — Planets no es un museo normal, es un recorrido inmersivo:
 
@@ -72,10 +77,10 @@ Es **Planets**, no Borderless. Va en el **Día 4** por la tarde.
 - 👖 **Lleven pantalón que se enrolle fácil.** Jeans ajustados son un problema real; el museo presta shorts si hace falta, pero es fila extra.
 - 👗 **Eviten falda o vestido**: buena parte del piso es espejo.
 - 🧦 Calcetines de repuesto en la mochila. El agua está climatizada y adentro hace calor, pero salir a la calle de Toyosu en diciembre con los pies húmedos no es agradable.
-- ⏱️ **1.5–2.5 h**. Es la mitad de lo que pide Borderless, y por eso el Día 4 conserva Akihabara, el Palacio Imperial y Ginza completos.
+- ⏱️ **1.5–2.5 h**. Al ser a las 08:00, salen ~10:30 con el día completo por delante: Ginza, Palacio Imperial y Akihabara.
 - 📸 Fotografía permitida, sin flash. No lleven nada que no quieran que se moje.
 
-**Reserva**: web oficial, **boleto por franja horaria**. Reservar **3–4 semanas antes**; las franjas de tarde/noche se agotan primero.
+**Reserva**: ✅ hecha — franja de las **08:00**.
 
 ### Si alguna vez quieren reconsiderar
 
@@ -103,7 +108,7 @@ Es **Planets**, no Borderless. Va en el **Día 4** por la tarde.
 
 ## 🕊️ Museo Memorial de la Paz — el que cuesta un día entero
 
-El museo en sí es barato (~¥200) y no necesita reserva. Lo caro es **llegar**: es el único de los cinco que obliga a rediseñar un día completo.
+El museo en sí es barato (~¥200) y no necesita reserva. Lo caro es **llegar**: es el único de la lista que obliga a rediseñar un día completo.
 
 - **Cómo**: excursión de día desde Osaka en el **Día 12 (mié 23 dic)**. Shin‑Osaka → Hiroshima en Nozomi, ~85–90 min.
 - **Costo del tren**: ~¥20,000–22,000 por persona ida y vuelta. Con **Hikari/Sakura** (~1 h 40) baja algo y sí entra en JR Pass, pero un solo redondo no rentabiliza el pase.
@@ -119,13 +124,11 @@ El museo en sí es barato (~¥200) y no necesita reserva. Lo caro es **llegar**:
 
 | Cuándo | Qué |
 |---|---|
-| **Septiembre 2026** 🚨 | Registrar el **sorteo de Nintendo** (3 fechas). Crear cuenta Nintendo antes. |
-| **1 de octubre 2026** | Revisar resultado del sorteo. Si sale: pagar. Si no: agendar revisiones del sitio. |
-| **Mediados de octubre** | Primera ola de cupos liberados de Nintendo (si no salió el sorteo). |
-| **Noviembre** | Reservar **teamLab Planets** (3–4 semanas antes del 15 dic), franja de ~17:00. |
-| **9–10 de noviembre** | ⏰ **Ghibli**: venta a las 10:00 JST del 10 nov. Cuenta Lawson lista con antelación. |
+| ~~Septiembre–octubre 2026~~ | ✅ **Nintendo**: comprado — dom 20 dic, 14:00〜14:30. |
+| ~~Noviembre~~ | ✅ **teamLab Planets**: comprado — mar 15 dic, 08:00. |
+| ~~10 de noviembre~~ | ❌ **Ghibli**: no se consiguió. |
 | **Noviembre** | Comprar Shinkansen de Hiroshima si se confirma la Opción A del Día 12. |
-| **Diciembre, antes de salir** | Reverificar horarios y cierres de fin de año de **Museo Nacional de Tokio** y **Ghibli**. |
+| **Diciembre, antes de salir** | Reverificar horarios y cierres de fin de año del **Museo Nacional de Tokio**. |
 
 ## Enlaces internos
 

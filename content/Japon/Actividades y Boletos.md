@@ -5,13 +5,10 @@
 
 ## Tokio
 
-- teamLab — **Planets (Toyosu)**, ver [[Museos]]
-  - Compra online anticipada por franja horaria; los horarios nocturnos se agotan.
+- teamLab — **Planets (Toyosu)** ✅ **mar 15 dic, 08:00**, ver [[Museos]]
   - Planets se recorre **descalzo y con agua hasta la rodilla**: pantalón que se enrolle, calcetines de repuesto.
   - Info oficial: <https://www.teamlab.art/e/planets/>
-- Ghibli Museum (Mitaka)
-  - Boletos con cupo limitado; ventas mensuales vía Lawson o sitios autorizados.
-  - Info oficial: <https://www.ghibli-museum.jp/en/>
+- ~~Ghibli Museum (Mitaka)~~ — ❌ no se consiguieron boletos.
 - Miradores
   - Shibuya Sky: <https://www.shibuya-scramble-square.com/sky/en/>
   - Tokyo Skytree: <https://www.tokyo-skytree.jp/en/>
@@ -79,9 +76,9 @@
 
 ## Checklist de boletos 
 
-- [ ] 🚨 **Museo Nintendo (Uji)** — sorteo con 3 meses de anticipación: **registrarse en septiembre 2026**, resultados 1 oct. Ver [[Museos]]
-- [ ] **teamLab Planets** (Toyosu, Día 4) — reservar 3–4 semanas antes; ojo: descalzo y con agua
-- [ ] **Ghibli Museum** (Día 3) — venta **10 nov 2026, 10:00 JST** vía Lawson; se agota en minutos
+- [x] **Museo Nintendo (Uji)** — ✅ dom 20 dic, entrada 14:00〜14:30. Ver [[Museos]]
+- [x] **teamLab Planets** (Toyosu, Día 4) — ✅ mar 15 dic, 08:00; ojo: descalzo y con agua
+- [x] ~~**Ghibli Museum**~~ — ❌ sin boletos; Día 3 en la mañana queda libre
 - [ ] Miradores (Shibuya Sky o Skytree) — opcional; noches más impresionantes en invierno
 - [ ] USJ (con Express Pass si es fin de semana) — ⚠️ Temporada alta, reservar ASAP
 - [ ] Disney (parque elegido) — ⚠️ Navidad = muy concurrido, comprar boletos pronto

@@ -8,7 +8,7 @@
 
 | Vuelo     | Ruta            | Fecha               | Sale        | Llega                       | Duración     | Equipo       |
 | --------- | --------------- | ------------------- | ----------- | --------------------------- | ------------ | ------------ |
-| **NH179** | MEX T1 → NRT T1 | **Vie 11 dic 2026** | 06:00 (CST) | **Sáb 12 dic 11:55 (JST)**  | ~14 h 35 min | Boeing 787-8 |
+| **NH179** | MEX T1 → NRT T1 | **Vie 11 dic 2026** | **06:15** (CST) | **Sáb 12 dic 11:55 (JST)**  | ~14 h 35 min | Boeing 787-8 |
 | **NH180** | NRT T1 → MEX T1 | **Sáb 26 dic 2026** | 16:50 (JST) | **Sáb 26 dic ~14:05 (CST)** | ~12 h 15 min | Boeing 787-8 |
 
 **Tarifa comprada:** **Value Plus**, clase económica **K**. Costo: **MXN 80,880** por los dos boletos (40,440 c/u).
@@ -25,20 +25,22 @@
 
 ---
 
-## 1) Salida de CDMX — el vuelo de las 6:00 am ⏰
+## 1) Salida de CDMX — el vuelo de las 6:15 am ⏰
+
+> 🔄 **Cambio de horario**: NH179 ahora sale a las **06:15** (antes 06:00). Cronograma ajustado abajo; confirmar la hora de llegada a Narita en la reserva.
 
 | Hito                     | Hora            | Nota                                      |
 | ------------------------ | --------------- | ----------------------------------------- |
-| Salir de casa            | **02:30–02:40** | Sin tráfico, pero sin margen tampoco      |
-| Llegar al AICM T1        | **03:10–03:30** | Recomendado 3 h antes para internacional  |
-| Mostrador ANA abre       | ~03:00–03:30    | Abre 2.5–3 h antes; no sirve llegar antes |
-| **Mostrador ANA cierra** | **05:00**       | 60 min antes de la salida — límite duro   |
+| Salir de casa            | **02:45–02:55** | Sin tráfico, pero sin margen tampoco      |
+| Llegar al AICM T1        | **03:25–03:45** | Recomendado 3 h antes para internacional  |
+| Mostrador ANA abre       | ~03:15–03:45    | Abre 2.5–3 h antes; no sirve llegar antes |
+| **Mostrador ANA cierra** | **05:15**       | 60 min antes de la salida — límite duro   |
 | Documentar 1 maleta      | +10–15 min      | Van ligeros a la ida                      |
-| Despegue                 | **06:00**       |                                           |
+| Despegue                 | **06:15**       |                                           |
 
 ### Consideraciones
 
-- **Check-in en línea:** abre **24 h antes = jueves 10 dic, 06:05**. Hacerlo apenas abra para asegurar asientos juntos, sobre todo si la tarifa no incluía selección gratuita.
+- **Check-in en línea:** abre **24 h antes = jueves 10 dic, 06:15**. Hacerlo apenas abra para asegurar asientos juntos, sobre todo si la tarifa no incluía selección gratuita.
 
 ---
 
@@ -157,7 +159,6 @@ Los business hotels japoneses son muy compactos (11–18 m²). Con 1 maleta el *
 
 ### Otros pendientes del día 26
 
-- Devolver **pocket Wi-Fi** si se rentó (buzones en el aeropuerto).
 - **Gastar el saldo de la IC card** (Suica/PASMO) en konbini del aeropuerto; el reembolso presencial es un trámite molesto.
 - **El 26 de diciembre es sábado post-Navidad**: Narita va a estar lleno. Todos los márgenes de este cronograma son mínimos, no holgados.
 - El **impuesto de salida de Japón (¥1,000)** ya viene incluido en el boleto; no se paga aparte.
@@ -263,7 +264,7 @@ ANA no siempre publica estas reglas por ruta, así que conviene sacarlas del cor
 - [ ] **Elegir asientos concretos** en el 787-8 (ver mapa en SeatGuru / aeroLOPA)
 - [ ] Abrir cuenta en el programa de millas elegido y **registrar el número en la reserva**
 - [ ] Solicitar comida especial si aplica
-- [ ] Contratar **seguro de viaje** (ver [[Documentos y Requisitos]])
+- [x] Contratar **seguro de viaje** — ✅ IATI (ver [[Documentos y Requisitos]])
 - [ ] Verificar vigencia del pasaporte ≥ 6 meses
 
 ### Un mes antes (noviembre)
@@ -276,7 +277,7 @@ ANA no siempre publica estas reglas por ruta, así que conviene sacarlas del cor
 
 - [ ] **Registrar Visit Japan Web** (ambos viajeros, ≥6 h antes de aterrizar) y guardar los QR como captura de pantalla
 - [ ] Verificar el horario de NH179 y NH180 por si hubo ajuste
-- [ ] **Check-in en línea: jue 10 dic, 06:00** (24 h antes)
+- [ ] **Check-in en línea: jue 10 dic, 06:15** (24 h antes)
 - [ ] Pesar cada maleta (≤23 kg)
 - [ ] Power banks y baterías → **cabina**
 - [ ] Foto de cada maleta y su contenido
@@ -288,7 +289,6 @@ ANA no siempre publica estas reglas por ruta, así que conviene sacarlas del cor
 - [ ] Dejar las compras tax-free **accesibles** el día del regreso
 - [ ] Programar ta-q-bin de regreso con 2 días de anticipación si aplica
 - [ ] Gastar saldo de la IC card
-- [ ] Devolver pocket Wi-Fi
 
 ## Referencias
 

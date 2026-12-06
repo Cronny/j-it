@@ -17,11 +17,13 @@
 | Envío de equipaje      |         500 | 🔽 Llegan con **1 maleta**: el ta‑q‑bin deja de ser necesario. Queda solo como respaldo |
 | Comida                 |      16,000 | ~535 por persona/día promedio                                         |
 | Actividades            |       5,000 | Atracciones + eventos navideños                                       |
-| Conectividad           |       1,000 | eSIM/pocket Wi‑Fi básico                                              |
-| Seguro de viaje        |       1,500 | Plan con cobertura temporada alta                                     |
+| Conectividad           |   **2,012** | ✅ **Contratado** — eSIM Holafly                                       |
+| Seguro de viaje        |   **4,913** | ✅ **Contratado** — IATI                                               |
 | Maleta extra           |   600–1,800 | 🆕 Se compra en Japón (Don Quijote). Ver [[Tiendas a revisar]]         |
 | Misceláneo             |         500 | Calentadores (kairo), emergencias                                     |
 | **Total**              | **156,880** | ⚠️ **+36,880 sobre el objetivo de 120,000**                           |
+
+> 🔄 **Actualización dic 2026**: conectividad (**Holafly, 2,012**) y seguro (**IATI, 4,913**) ya contratados — **+4,425** sobre lo estimado (1,000 + 1,500). Con eso el total de la nota de septiembre sube de ~153,800 a **~158,200**.
 
 > 📉 **Actualización sept 2026** *(alojamiento completo, cifras reales)*: con hospedaje **real** de 29,918 (−8,082) y el Shinkansen de Hiroshima sumado (+5,000, solo si eligen la Opción A del Día 12), el total baja a **~153,800**. El sobrecosto pasa de 36,880 a **~33,800** sin tocar ninguna experiencia.
 
@@ -103,16 +105,17 @@ Presupuestado: **38,000 MXN** (~2,714/noche). ✅ **Alojamiento completo — las
 - Seleccionar 3–5 pagadas prioritarias y el resto gratuitas/low‑cost.
 - Ejemplos: miradores de pago, USJ (si entra al presupuesto, ajustar otras partidas).
 
-#### Los 5 museos elegidos (2 personas) — ver [[Museos]]
+#### Los museos elegidos (2 personas) — ver [[Museos]]
 
 | Museo | Día | ¥ por persona | ¥ los dos | MXN aprox. |
 |---|---|---:|---:|---:|
 | Museo Nacional de Tokio | 2 | 1,000 | 2,000 | ~245 |
-| Ghibli Museum | 3 | 1,000 | 2,000 | ~245 |
 | teamLab Planets | 4 | ~3,800 | 7,600 | ~925 |
 | Museo Nintendo | 9 | 3,300 | 6,600 | ~800 |
 | Memorial de la Paz (Hiroshima) | 12 | 200 | 400 | ~50 |
-| **Entradas, total** | | | **18,600** | **~2,260** |
+| **Entradas, total** | | | **16,600** | **~2,015** |
+
+> ❌ Ghibli salió del plan (no se consiguieron boletos).
 
 - ✅ **Las entradas caben en los 5,000 MXN ya presupuestados** y aún dejan margen para un mirador y algún evento navideño.
 - ⚠️ **Lo que sí mueve la aguja es Hiroshima**: el Shinkansen redondo Shin‑Osaka↔Hiroshima cuesta ~¥20,000–22,000 por persona (**~5,000 MXN por los dos**), y esa partida no está en el presupuesto actual.
@@ -122,13 +125,11 @@ Presupuestado: **38,000 MXN** (~2,714/noche). ✅ **Alojamiento completo — las
 
 ### Conectividad
 
-- eSIM local de datos o pocket Wi‑Fi para ambos.
-- Estimación: 1,000 MXN.
+- ✅ **Contratado: eSIM Holafly** para ambos — **2,012.10 MXN**.
 
 ### Seguro de viaje
 
-- Plan básico con cobertura médica y cancelación.
-- Comparar opciones y promociones bancarias.
+- ✅ **Contratado: IATI** — **4,913.26 MXN**. Ver [[Documentos y Requisitos]].
 
 ## Distribución por día (promedio)
 
@@ -181,8 +182,7 @@ Ordenadas por impacto. El hospedaje es la única partida con músculo real: **38
 
 - Asegurar hospedaje con cancelación gratuita e ir re‑buscando ofertas.
 - Comprar con antelación boletos de Shinkansen en fechas pico.
-- Actividades de alta demanda: reservar cuanto antes (teamLab, Ghibli, USJ, Disney).
-- 🚨 **Museo Nintendo**: sorteo con 3 meses de anticipación — la ventana es **septiembre 2026**. Calendario completo en [[Museos]].
+- Actividades de alta demanda: reservar cuanto antes (USJ, Disney). teamLab y Nintendo ✅ ya comprados.
 
 ## Referencias
 
