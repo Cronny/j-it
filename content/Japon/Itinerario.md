@@ -152,20 +152,21 @@
 - Umeda Sky Building (mirador con vistas de la ciudad iluminada, ***Revisar iluminaciones***).
 - Mercado Kuromon (cierra **17:00pm**)
 - **Comprar aquí la maleta extra** — Don Quijote de Dotonbori, ¥5,000–15,000.
-### Día 12 — Miércoles 23 dic · Hiroshima, USJ o Kobe/Himeji (elige 1)
-**Verificado:** 
-- [ ] 
-- 🕊️ **Opción A — Hiroshima en el día** (única forma de meter el Memorial de la Paz sin romper el itinerario):
-	- 07:00 Shin‑Osaka → **08:30 Hiroshima** (Nozomi, ~85–90 min). Tranvía hasta Genbaku‑Dome‑mae (~15 min).
-		- 🚇 Desde Namba: **Midosuji directo, ~16 min** (primer tren 05:10). Salen del hotel ~06:15. La zona del hotel **no complica este día**.
-		- 💤 Si se saltan Miyajima, con salir a las **08:00** basta: llegan 09:30, museo 10:00–12:00, y de vuelta en Osaka ~18:30.
-	- 09:00–11:00 **Museo Memorial de la Paz** (~¥200, abre 8:30; en diciembre cierra 17:00). Sin reserva. Alrededor: Cúpula Genbaku y Parque de la Paz.
-	- 12:00 Comida: okonomiyaki estilo Hiroshima (Okonomimura).
-	- 14:00–17:00 opcional **Miyajima** (JR + ferry, ~1 h): torii flotante y ostras a la parrilla 🦪 — de temporada en diciembre.
-	- Regreso ~18:00–19:00; en Osaka ~20:30.
-	- ~**¥20,000–22,000 por persona** ida y vuelta en Nozomi (~4,600 MXN por los dos, solo el tren). Con **Hikari/Sakura** (~1 h 40) sale algo menos y sí lo cubriría un JR Pass, pero **un solo redondo no rentabiliza el pase**.
-	- Sin Miyajima, el día se vuelve holgado y pueden volver a Osaka a las 16:00 con tarde libre.
-- **Opción B**: Kobe (Kitano, puerto y **Luminarie**) o Himeji (castillo).
+### Día 12 — Miércoles 23 dic · Hiroshima
+
+- [x] **Verificado:** 
+- **05:45** Despertar.
+- **06:20** Metro Midosuji de Namba a Shin‑Osaka (~16 min). Desayunar en estacion.
+- **07:00** Nozomi a Hiroshima, llegan **~08:25**.
+- **08:35** Tranvía línea 2 o 6 a Genbaku‑Dome‑mae (~15 min, ¥240, con Suica).
+- **08:50** Cúpula de la Bomba Atómica, Parque de la Paz: el Monumento a los Niños y el Cenotafio.
+- **09:30–11:30** Museo Memorial de la Paz (¥200).
+- **11:45** Comida (puede ser okonomiyaki estilo Hiroshima en Okonomimura (~10 min a pie)).
+- **12:45** Tranvía a la estación de Hiroshima, tren JR a Miyajimaguchi (~27 min, ¥420) y ferry JR (~10 min, ¥200 más ¥100 de impuesto de visitante). Llegar a Miyajima **~13:45**.
+- **13:45–16:30** Torii flotante, el santuario Itsukushima (¥300), venados y la calle Omotesando con ostras a la parrilla y momiji manju. Si sobra tiempo, el templo Daisho‑in (~15 min subiendo).
+- **~17:00** Se pone el sol. Ferry y JR de regreso a Hiroshima, llegan ~17:45.
+- **18:00–18:30** Nozomi a Shin‑Osaka, y llegan a Namba **~20:00–20:30**.
+
 ### Día 13 — Jueves 24 dic · Osaka → Tokio (Nochebuena)
 
 - [x] **Verificado:** 
@@ -177,7 +178,7 @@
 - Si el Día 4 se fue en teamLab, la iluminación de **Marunouchi Naka‑dori** se ve perfecto esta noche — Nochebuena es la mejor noche posible para verla.
 - **Nochebuena en Japón**
 #### Nochebuena (Pendiente elegir)
-- Sushi Koshikawa 
+- Sushi Koshikawa (Revisar en )
 - HALAL WAGYU RAMEN & BEEF CUTLET SHUNPUDOU
 - Ebisu Sushi Hatsume (Solo 2 horas de comer, Menu raro)
 - Nakajima (Por tiempos, 4.1)
