@@ -28,7 +28,7 @@ Promedio real: **2,137 MXN/noche** para los dos.
 |                |                                                                           |
 | -------------- | ------------------------------------------------------------------------- |
 | **Hotel**      | **Mitsui Garden Hotel Kyoto Shijo**                                       |
-| **Fechas**     | jue **17 dic** → lun **21 dic 2026** (4 noches)                           |
+| **Fechas**     | jue **17 dic** (15:00) → lun **21 dic 2026** (11:00) (4 noches)           |
 | **Habitación** | Compacta, con **tina profunda**                                           |
 | **Precio**     | **5,503.71 MXN** = 1,375.93/noche (el más barato del viaje)               |
 | **Ubicación**  | Shijō‑Karasuma · **6 min a pie de la estación Karasuma** (línea Karasuma) |
@@ -37,14 +37,14 @@ Promedio real: **2,137 MXN/noche** para los dos.
 
 ## Tokio 1 — 12 al 17 dic (5 noches)
 
-|                |                                                           |
-| -------------- | --------------------------------------------------------- |
-| **Hotel**      | **Hotel Sardonyx Ueno**                                   |
-| **Fechas**     | sáb **12 dic** → jue **17 dic 2026** (5 noches)           |
-| **Habitación** | Doble Superior, no fumadores, **13.5 m²**, cama de 140 cm |
-| **Precio**     | **8,302 MXN** = 1,660/noche                               |
-| **Incluye**    | Desayuno occidental gratis, ~06:45–09:15                  |
-| **Ubicación**  | ~8 min a pie de Keisei Ueno (terminal del Skyliner)       |
+|                |                                                                 |
+| -------------- | --------------------------------------------------------------- |
+| **Hotel**      | **Hotel Sardonyx Ueno**                                         |
+| **Fechas**     | sáb **12 dic** (15:00) → jue **17 dic 2026** (10:00) (5 noches) |
+| **Habitación** | Doble Superior, no fumadores, **13.5 m²**, cama de 140 cm       |
+| **Precio**     | **8,302 MXN** = 1,660/noche                                     |
+| **Incluye**    | Desayuno occidental gratis, ~06:45–09:15                        |
+| **Ubicación**  | ~8 min a pie de Keisei Ueno (terminal del Skyliner)             |
 
 ---
 
@@ -53,7 +53,7 @@ Promedio real: **2,137 MXN/noche** para los dos.
 |                |                                                                     |
 | -------------- | ------------------------------------------------------------------- |
 | **Hotel**      | **Cross Hotel Osaka**                                               |
-| **Fechas**     | lun **21 dic** → jue **24 dic 2026** (3 noches)                     |
+| **Fechas**     | lun **21 dic** (15:00) → jue **24 dic 2026** (11:00) (3 noches)     |
 | **Habitación** | **24 m²**, planta estándar (pisos 6–14)                             |
 | **Precio**     | **8,667.60 MXN** = 2,889.20/noche                                   |
 | **Ubicación**  | 30 seg a Shinsaibashi y Dotonbori · 3 min a pie de Namba (Midosuji) |
