@@ -2,7 +2,7 @@
 
 > ✅ **Vuelos ya resueltos**: ANA directo MEX ↔ Narita (NH179 / NH180). Todos los detalles del boleto, equipaje y aeropuertos están en [[Vuelos ANA]].
 > Esta nota cubre el transporte **una vez en Japón**: llegada desde Narita, tarjetas IC, Shinkansen vs. JR Pass, pases de metro y envío de equipaje.
-> Notas relacionadas: [[Itinerario]] · [[Presupuesto]] · [[Alojamiento]]
+> Notas relacionadas: [[Itinerario]] · [[Presupuesto]] · [[Alojamiento (investigacion)]]
 
 ## 1) Llegada y salida por Narita (NRT) 🛬
 

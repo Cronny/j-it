@@ -16,12 +16,34 @@
 
 ## Vista general
 
-| Ciudad | Dias    | Noches |
-| ------ | ------- | ------ |
-| Tokio  | 1 - 5   | 5      |
-| Kioto  | 6 - 9   | 4      |
-| Osaka  | 10 - 12 | 3      |
-| Tokio  | 13 - 15 | 2      |
+| Ciudad | Dias    | Fechas  | Noches |
+| ------ | ------- | ------- | ------ |
+| Tokio  | 1 - 5   | 12 - 17 | 5      |
+| Kioto  | 6 - 9   | 17 - 21 | 4      |
+| Osaka  | 10 - 12 | 21 - 24 | 3      |
+| Tokio  | 13 - 15 | 24 - 26 | 2      |
+### Resumen
+
+> **Diferencia de horario**: Japón va **15 horas adelante** de CDMX
+
+| Día | Fecha      | Ciudad                | Actividades principales                                     | Hotel (noche)             |
+| --- | ---------- | --------------------- | ----------------------------------------------------------- | ------------------------- |
+| 0   | Vie 11 dic | CDMX → Tokio          | Vuelo ANA NH179, sale 06:15                                 | Avion                     |
+| 1   | Sáb 12 dic | Tokio                 | Llegada a Narita 11:40, traslado a Ueno                     | Hotel Sardonyx Ueno       |
+| 2   | Dom 13 dic | Tokio                 | Asakusa (Sensō‑ji), Parque Ueno, Museo Nacional             | Hotel Sardonyx Ueno       |
+| 3   | Lun 14 dic | Tokio                 | Santuario Meiji, Harajuku, Shibuya Sky, iluminaciones       | Hotel Sardonyx Ueno       |
+| 4   | Mar 15 dic | Tokio                 | teamLab Planets (08:00), Ginza, Palacio Imperial, Akihabara | Hotel Sardonyx Ueno       |
+| 5   | Mié 16 dic | Nikkō (excursión)     | Tōshō‑gū, puente Shinkyo, Rinnō‑ji                          | Hotel Sardonyx Ueno       |
+| 6   | Jue 17 dic | Tokio → Kioto         | Shinkansen a Kioto, Gion y Pontocho                         | Mitsui Garden Kyoto Shijo |
+| 7   | Vie 18 dic | Kioto                 | Kiyomizudera, Sannenzaka/Ninenzaka                          | Mitsui Garden Kyoto Shijo |
+| 8   | Sáb 19 dic | Kioto                 | Bosque de bambú Arashiyama, Tenryū‑ji, Kinkaku‑ji           | Mitsui Garden Kyoto Shijo |
+| 9   | Dom 20 dic | Kioto (Uji)           | Fushimi Inari, Byōdō‑in, Museo Nintendo (14:00)             | Mitsui Garden Kyoto Shijo |
+| 10  | Lun 21 dic | Kioto → Osaka         | Tren a Osaka, Dotonbori y Namba                             | Cross Hotel Osaka         |
+| 11  | Mar 22 dic | Osaka                 | Castillo de Osaka, Umeda Sky, Mercado Kuromon               | Cross Hotel Osaka         |
+| 12  | Mié 23 dic | Hiroshima (excursión) | Parque y Museo de la Paz, Miyajima                          | Cross Hotel Osaka         |
+| 13  | Jue 24 dic | Osaka → Tokio         | Shinkansen a Tokio, compras, cena de Nochebuena             | Mitsui Garden Hotel Ueno  |
+| 14  | Vie 25 dic | Tokio                 | Navidad: día libre de compras                               | Mitsui Garden Hotel Ueno  |
+| 15  | Sáb 26 dic | Tokio → CDMX          | Vuelo ANA NH180, sale 16:50 → llega CDMX 14:40 (mismo día)  | — (de regreso en casa)    |
 
 ![[Pasted image 20260419184806.png]]
 

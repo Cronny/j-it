@@ -96,7 +96,7 @@ Promedio real: **2,137 MXN/noche** para los dos.
 
 ## Enlaces internos
 
-- [[Alojamiento]] · [[Itinerario]] · [[Presupuesto]] · [[Transporte]] · [[Museos]] · [[Tiendas a revisar]] · [[Dinero y Tarjetas]]
+- [[Alojamiento (investigacion)]] · [[Itinerario]] · [[Presupuesto]] · [[Transporte]] · [[Museos]] · [[Tiendas a revisar]] · [[Dinero y Tarjetas]]
 
 ## Referencias
 

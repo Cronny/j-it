@@ -5,10 +5,10 @@
 
 ## Tokio
 
-- teamLab — **Planets (Toyosu)** ✅ **mar 15 dic, 08:00**, ver [[Museos]]
+- teamLab — **Planets (Toyosu)** **mar 15 dic, 08:00**, ver [[Museos]]
   - Planets se recorre **descalzo y con agua hasta la rodilla**: pantalón que se enrolle, calcetines de repuesto.
   - Info oficial: <https://www.teamlab.art/e/planets/>
-- ~~Ghibli Museum (Mitaka)~~ — ❌ no se consiguieron boletos.
+- ~~Ghibli Museum (Mitaka)~~ — no se consiguieron boletos.
 - Miradores
   - Shibuya Sky: <https://www.shibuya-scramble-square.com/sky/en/>
   - Tokyo Skytree: <https://www.tokyo-skytree.jp/en/>

@@ -20,7 +20,7 @@
 - [[Ciudades y Rutas]] — guía de ciudades con atracciones, transporte y propuestas de ruta
 - [[Itinerario]] — ruta día por día, lugares y tiempos
 - [[Presupuesto]] — vuelos, hospedaje, tren, comida, experiencias
-- [[Alojamiento]] — zonas, hoteles/ryokan, reservas
+- [[Alojamiento (investigacion)]] — zonas, hoteles/ryokan, reservas
 - [[Hoteles]] — lista corta por ciudad, precios y orden de reserva 
 - [[Transporte]] — llegada por Narita, JR Pass, tarjetas IC (Suica/PASMO), pases de metro
 - [[Comida y Reservas]] — platillos imperdibles, restaurantes, tips de reserva
