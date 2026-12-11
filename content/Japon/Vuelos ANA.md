@@ -33,7 +33,7 @@
 | Llegar al AICM T1        | **03:25–03:45** | Recomendado 3 h antes para internacional  |
 | Mostrador ANA abre       | ~03:15–03:45    | Abre 2.5–3 h antes; no sirve llegar antes |
 | **Mostrador ANA cierra** | **05:15**       | 60 min antes de la salida — límite duro   |
-| Documentar 1 maleta      | +10–15 min      | Van ligeros a la ida                      |
+| Documentar 2 maletas     | +10–15 min      | Una por persona; van ligeros a la ida     |
 | Despegue                 | **06:15**       |                                           |
 
 ### Consideraciones
@@ -53,7 +53,7 @@
 
 ### Estrategia recomendada 
 
-**Plan acordado: salen con 2 maletas, vuelven con 4 (o 3).** Las maletas extras se compran en Japón.
+**Plan acordado: salen con 2 maletas (una cada quien), vuelven con 4 (dos cada quien).** Cada quien compra su maleta extra en Japón. Al regreso se usa **la franquicia completa**: no queda espacio para una 5ª pieza sin pagar exceso.
 ### Restricciones importantes
 
 - **Power banks y baterías de litio sueltas: solo en cabina**, nunca documentadas. ANA lo aplica estrictamente.
@@ -62,7 +62,7 @@
 - Etiquetar cada maleta por fuera **y por dentro** con nombre, teléfono y correo.
 - Tomar **foto de cada maleta cerrada y de su contenido** antes de documentar.
 
-### Equipaje dentro de Japón para 1 maleta por persona
+### Equipaje dentro de Japón (1 maleta por persona; 2 al final)
 
 **a) Regla de equipaje sobredimensionado del Shinkansen**
 
@@ -81,7 +81,7 @@ Las maletas al límite de ANA (**158 cm**) quedan **apenas 2 cm por debajo** del
 
 El [[Itinerario]] contempla Tokio→Kioto (Día 6), Kioto→Osaka (Día 10) y Osaka→Tokio (Día 13). 
 
- El tramo que se puede complicar es **Osaka→Tokio (Día 13)**, porque para entonces ya existirá la maleta nueva de compras. Ahí el ta‑q‑bin sera útil.
+El tramo que se complica es **Osaka→Tokio (Día 13)**, porque para entonces ya existen las **2 maletas nuevas** (4 en total). Ahí el ta‑q‑bin es necesario: mandar las 2 nuevas y viajar con una cada quien.
 
 **c) Ta-Q-Bin (takkyubin)**
 

@@ -1,22 +1,19 @@
 # Lista de equipaje — Japón (15 días, Invierno ❄️)
 
-> **Temporada: Invierno (12–26 diciembre 2026)**. Viajeros: 2 personas. Optimizar para tren y espacios reducidos.
+> **Temporada: Invierno (12–26 diciembre 2026)**. Viajeros: 2 personas. Pensar en tren y espacios reducidos.
 > Clima esperado: 0–10 °C, posible nieve. Días cortos (anochece ~17:00).
-> ✈️ **Vuelos ANA con equipaje documentado incluido** — franquicia completa y reglas en [[Vuelos ANA]].
+>  **Vuelos ANA con equipaje documentado incluido** — franquicia completa y reglas en [[Vuelos ANA]].
 
 ## Estrategia general
 
 **Franquicia disponible (ANA Economy, 2 pasajeros):**
 
-| Tipo | Por pasajero | Total | Límite |
-|---|---|---|---|
-| Documentado | **2 piezas** | **4 piezas** | 23 kg y 158 cm lineales c/u |
-| Cabina | 1 maleta + 1 personal | 4 piezas | **10 kg combinados** por pasajero |
+| Tipo        | Por pasajero          | Total        | Límite                            |
+| ----------- | --------------------- | ------------ | --------------------------------- |
+| Documentado | **2 piezas**          | **4 piezas** | 23 kg y 158 cm lineales c/u       |
+| Cabina      | 1 maleta + 1 personal | 4 piezas     | **10 kg combinados** por pasajero |
 
-- **Ir con las maletas a medio llenar.** La franquicia está pagada en ambos sentidos: el espacio libre en la ida es espacio gratis para compras en el regreso. Japón se presta muchísimo a comprar.
-- **Sugerencia concreta:** llevar 2–3 maletas llenas en la ida (no las 4) y reservar el resto de la franquicia para el regreso. Una maleta plegable de reserva pesa poco y resuelve el problema.
 - Usar organizadores (packing cubes) para ropa y accesorios.
-- ✅ **Plan de equipaje: salir con 1 maleta, volver con 2.** La segunda se compra en Japón para las compras. Empacar para 15 días en una sola maleta obliga a lavar en el camino — la mayoría de los business hotels tienen lavadoras de monedas. Ver [[Tiendas a revisar]] y [[Vuelos ANA]].
 
 ### Reparto por pieza
 
@@ -29,7 +26,7 @@
 | Una muda de ropa y kit mínimo de higiene | Paraguas, kit de lavandería |
 | Objetos de valor | Líquidos de más de 100 ml |
 
-> 🚨 **Ojo con el tax‑free en el regreso**: desde nov 2026 aduanas puede pedir ver las compras exentas de impuesto **antes** de documentar. No las entierres en una maleta que ya vas a cerrar. Ver [[Vuelos ANA]].
+> **Tax‑free en el regreso**: desde nov 2026 aduanas puede pedir ver las compras exentas de impuesto **antes** de documentar. No entierrar en una maleta que ya vas a cerrar. Ver [[Vuelos ANA]].
 
 ## Documentos y esenciales
 
@@ -138,7 +135,7 @@ Japón en invierno tiene un contraste marcado: afuera hace frío (0–10 °C), p
 - [ ] **Power banks y baterías sueltas → cabina**, nunca en bodega
 - [ ] Etiquetas con nombre, teléfono y correo, **por fuera y por dentro** de cada maleta
 - [ ] **Foto de cada maleta cerrada y de su contenido** (acelera cualquier reclamación)
-- [ ] Dejar espacio/peso libre para el regreso, o llevar maleta plegable de reserva
+- [ ] Salir con **1 maleta por persona**: las otras 2 piezas de la franquicia son para las maletas que se compran en Japón
 
 ## Apps recomendadas
 

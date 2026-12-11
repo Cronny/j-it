@@ -1,7 +1,7 @@
 # Compras — plan, tiendas y reglas 🛍️
 
-> **Estrategia acordada**: llegar ligeros (**1 maleta**) y volver con **2**, comprando una maleta extra en Japón.
-> La franquicia ANA da **4 piezas documentadas / 92 kg** entre los dos (ver [[Vuelos ANA]]), así que sobra espacio: aun con 2 maletas quedan **2 slots libres**.
+> **Estrategia acordada**: salir con **1 maleta cada quien (2)** y volver con **2 cada quien (4)**, comprando **una maleta extra por persona** en Japón.
+> La franquicia ANA da **4 piezas documentadas / 92 kg** entre los dos (ver [[Vuelos ANA]]). Con 4 maletas al regreso **se usa la franquicia completa: no queda ningún slot libre**. Cualquier pieza adicional se cobra como exceso.
 
 ## 🚨 Lo que hay que corregir del plan
 
@@ -17,8 +17,8 @@
 
 ### El plan corregido
 
-1. **Comprar la maleta extra en Osaka**, Día 11 o 12 (Don Quijote de Dotonbori, ¥5,000–15,000 ≈ 600–1,800 MXN). Para entonces ya cargan compras de Kioto y Osaka, y **solo queda un traslado**.
-	- Alternativa: comprarla en el **bloque 1** en **Ameyoko** (Ueno), que está pegado al hotel y vende maletas baratas. Conviene si quieren comprar desde el día uno.
+1. **Comprar las 2 maletas extra (una por persona) en Osaka**, Día 11 o 12 (Don Quijote de Dotonbori, ¥5,000–15,000 ≈ 600–1,800 MXN). Para entonces ya cargan compras de Kioto y Osaka, y **solo queda un traslado**.
+	- Alternativa: comprarlas en el **bloque 1** en **Ameyoko** (Ueno), que está pegado al hotel y vende maletas baratas. Conviene si quieren comprar desde el día uno.
 2. **Comprar a lo largo del viaje**, no solo en Tokio. Kioto y Osaka tienen cosas que Tokio no: Nishiki, artesanía de Kioto, **matcha de Uji** (cae en el Día 9), Kuromon, Den Den Town.
 3. **Bloque 2 = remate**, no la totalidad: lo pesado o específico de Tokio, y reempacar.
 
@@ -26,7 +26,7 @@
 
 Desde el **1 de noviembre de 2026** Japón pasó a *"pagas primero, te reembolsan después"*. Esto choca de frente con "comprar una maleta y llenarla":
 
-- 🔴 **NO documenten la maleta nueva antes de pasar por aduana.** Customs tiene que **ver** la mercancía tax‑free para autorizar el reembolso. Si va facturada, no hay reembolso.
+- 🔴 **NO documenten las maletas nuevas antes de pasar por aduana.** Customs tiene que **ver** la mercancía tax‑free para autorizar el reembolso. Si va facturada, no hay reembolso.
 - 📦 **Empaquen lo tax‑free en una capa identificable**, arriba o en una sola maleta, para poder abrirla y mostrarla rápido.
 - 🧾 Guarden **todos los recibos juntos** y los pasaportes a la mano.
 - ⏱️ En Narita: **primero el mostrador de reembolso, después documentar**. Suma **30–45 min** al día de salida.
@@ -52,7 +52,7 @@ Desde el **1 de noviembre de 2026** Japón pasó a *"pagas primero, te reembolsa
 
 ## ⚖️ Límites que sí importan
 
-- El problema no es el **número** de maletas (les sobran), es el **peso**: **23 kg por pieza**. Cerámica, libros y snacks lo revientan rápido.
+- Con 4 maletas el **número** ya está al tope de la franquicia (2 por persona): **no hay margen para una 5ª pieza**. Y el **peso** sigue siendo el límite real: **23 kg por pieza**. Cerámica, libros y snacks lo revientan rápido.
 - 💡 Ya está contemplado comprar una **báscula de mano digital** (~200 MXN) en [[Vuelos ANA]]. Con este plan pasa de buena idea a necesaria.
 - Cabina: **10 kg por persona** (maleta + artículo personal).
 - 🔋 Power banks y baterías de litio: **solo en cabina**, nunca documentadas.
@@ -75,7 +75,7 @@ Desde el **1 de noviembre de 2026** Japón pasó a *"pagas primero, te reembolsa
 
 ## Checklist
 
-- [ ] Comprar la maleta extra en Osaka (Día 11–12) o en Ameyoko (bloque 1)
+- [ ] Comprar las 2 maletas extra (una por persona) en Osaka (Día 11–12) o en Ameyoko (bloque 1)
 - [ ] Comprar báscula de mano digital **antes** de salir de México
 - [ ] Comprar en Kioto y Osaka, no dejar todo para el bloque 2
 - [ ] Guardar todos los recibos tax‑free juntos

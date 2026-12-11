@@ -65,7 +65,7 @@
 - Migración y aduanas con el **QR de Visit Japan Web** (registrarlo antes de volar).
 - Activar **eSIM** (instalarla en México y encender los datos al aterrizar).
 - Cargar tarjeta IC (Suica/PASMO).
-- Traslado al hotel: Tomar el **Keisei Skyliner** (¥2,580, 36–41 min a Nippori/Ueno, andén en B1 de la T1) o **Narita Express** a Tokyo Station. Alternativa económica: Access Express (¥1,280, ~65 min).
+- Traslado al hotel: **Keisei Skyliner, ya comprado** (combo ida y vuelta + metro 72 h). Canjear en la **taquilla del Skyliner en el B1 de la T1** con el voucher y los dos pasaportes, y bajar en **Keisei Ueno** (última parada). **No usar el pase de metro hoy**: estrenarlo el 13. Ver [[Transporte]].
 - **Hotel Sardonyx Ueno** (~8 min a pie de Keisei Ueno). Llegada **~14:30** (el check-in es a las 15:00)
 - **Recordar** anochece temprano, si no queda mucho tiempo aprovechar iluminaciones navideñas cercanas
 
@@ -124,7 +124,8 @@
 ### Día 6 — Jueves 17 dic · Tokio → Kioto
 
 - [x] **Verificado:** 
-- Check‑out y Shinkansen (aprox. 2 h 15 min desde Tokyo Station).
+- **10:00** check‑out. **Nozomi 11:03** desde Tokyo Station → Kioto ~13:15. Carro **10 (Green)**, asientos **17-C y 17-D**. Ver [[Shinkansen]].
+- Al llegar a JR Kioto: **recoger los Kansai-Hiroshima Pass** (pasaportes, Nu, número de reserva y de identificación).
 - **Check‑in en Mitsui Garden Hotel Kyoto Shijo** (Shijō‑Karasuma, 6 min a pie de la estación Karasuma). Ver [[Hoteles]].
 - Paseo vespertino por Gion y Pontocho.
 - **Invierno tip**: Hanatoro (iluminación en Arashiyama/Higashiyama) suele estar activo en diciembre.
@@ -173,28 +174,29 @@
 - **09:00am** Castillo de Osaka y parque (ambiente tranquilo invernal).
 - Umeda Sky Building (mirador con vistas de la ciudad iluminada, ***Revisar iluminaciones***).
 - Mercado Kuromon (cierra **17:00pm**)
-- **Comprar aquí la maleta extra** — Don Quijote de Dotonbori, ¥5,000–15,000.
+- **Comprar aquí las 2 maletas extra (una por persona)** — Don Quijote de Dotonbori, ¥5,000–15,000 c/u.
 ### Día 12 — Miércoles 23 dic · Hiroshima
 
 - [x] **Verificado:** 
 - **05:45** Despertar.
 - **06:20** Metro Midosuji de Namba a Shin‑Osaka (~16 min). Desayunar en estacion.
-- **07:00** Nozomi a Hiroshima, llegan **~08:25**.
+- **07:11** Nozomi 101 a Hiroshima (carro 14, 13-D y 13-E), llegan **08:36**.
 - **08:35** Tranvía línea 2 o 6 a Genbaku‑Dome‑mae (~15 min, ¥240, con Suica).
 - **08:50** Cúpula de la Bomba Atómica, Parque de la Paz: el Monumento a los Niños y el Cenotafio.
 - **09:30–11:30** Museo Memorial de la Paz (¥200).
 - **11:45** Comida (puede ser okonomiyaki estilo Hiroshima en Okonomimura (~10 min a pie)).
-- **12:45** Tranvía a la estación de Hiroshima, tren JR a Miyajimaguchi (~27 min, ¥420) y ferry JR (~10 min, ¥200 más ¥100 de impuesto de visitante). Llegar a Miyajima **~13:45**.
+- **12:45** Tranvía a la estación de Hiroshima, tren JR a Miyajimaguchi (~27 min) y ferry JR (~10 min). Los dos van **incluidos en el Kansai-Hiroshima Pass**; solo se pagan ¥100 de impuesto de visitante. Llegar a Miyajima **~13:45**.
 - **13:45–16:30** Torii flotante, el santuario Itsukushima (¥300), venados y la calle Omotesando con ostras a la parrilla y momiji manju. Si sobra tiempo, el templo Daisho‑in (~15 min subiendo).
-- **~17:00** Se pone el sol. Ferry y JR de regreso a Hiroshima, llegan ~17:45.
-- **18:00–18:30** Nozomi a Shin‑Osaka, y llegan a Namba **~20:00–20:30**.
+- **~16:55** Se pone el sol. Quedarse a ver el **torii y el santuario iluminados** al anochecer. Comer las ostras y los momiji antes: las tiendas cierran ~17:00–17:30.
+- **~17:35** Ferry (cada ~15 min; **el último que conviene sale ~17:45**) y JR de Miyajimaguchi a Hiroshima. Llegan ~18:20. Comprar un ekiben para cenar en el Shinkansen.
+- **18:43** Nozomi 56 a Shin‑Osaka (carro 12, 14-D y 14-E), llega 20:04, y llegan a Namba **~20:35**.
 
 ### Día 13 — Jueves 24 dic · Osaka → Tokio (Nochebuena)
 
 - [x] **Verificado:** 
-- Shinkansen de regreso a Tokio desde Shin‑Osaka (~16 min en Midosuji desde Namba).
+- **~10:45** check-out. Midosuji a Shin‑Osaka (~16 min). **Nozomi 11:39** → Tokyo ~14:10. Carro **13**, asientos **1-D y 1-E**. Ver [[Shinkansen]].
 - **El único tramo con dos maletas por persona:**
-	- **Mandar la maleta nueva por ta‑q‑bin el Día 12 (23 dic)** desde recepción del Cross Hotel al Mitsui Garden Ueno — llega el 24, ~¥2,500. Necesitan nombre, dirección en japonés, teléfono del hotel destino y fecha de check‑in.
+	- **Mandar las 2 maletas nuevas por ta‑q‑bin el Día 12 (23 dic)** desde recepción del Cross Hotel al Mitsui Garden Ueno — llegan el 24, ~¥5,000 las dos. Necesitan nombre, dirección en japonés, teléfono del hotel destino y fecha de check‑in.
 - **Check‑in en Mitsui Garden Hotel Ueno** (desde las 15:00). Check‑out el 26 a las **11:00**
 - **Bloque de compras.** Llegan a Tokyo Station: los **niveles subterráneos** (Pokémon, Ghibli, Harry Potter, Character Street) están ahí mismo, y Ginza queda a la mano. Ver [[Tiendas a revisar]].
 - Si el Día 4 se fue en teamLab, la iluminación de **Marunouchi Naka‑dori** se ve perfecto esta noche — Nochebuena es la mejor noche posible para verla.
@@ -211,11 +213,12 @@
 - [x] **Verificado:** 
 -  **El único día completo de compras del viaje.** Las tiendas **abren normal**: Navidad no es feriado en Japón. Ikebukuro, Shinjuku, Shibuya, Shimokitazawa.
 - **Navidad en Japón**: No es feriado oficial; tiendas y atracciones abren normal. Ambiente festivo pero no religioso.
+- 🚆 **Pendiente hoy:** pasar a la taquilla del Skyliner en **Keisei Ueno** y apartar el regreso de mañana (~11:30–11:45) con el boleto de regreso y los pasaportes.
 
 ### Día 15 — Sábado 26 dic · Salida
 
 - [x] **Verificado:** 
-- **11:00**: check‑out y salida. Skyliner desde Ueno/Nippori (36–41 min).
+- **11:00**: check‑out y caminar a **Keisei Ueno**. Skyliner de **~11:30–11:45** (apartado el 25 en la taquilla de Keisei Ueno con el boleto de regreso). Bajar en **Narita Terminal 1**, la última parada. Ver [[Transporte]].
 - **12:30–13:00**: llegar a **Narita Terminal 1**.
 - ⚠️ **Trámite de reembolso tax‑free ANTES de documentar maletas** (sistema nuevo desde nov 2026: pagas el IVA en tienda y te lo reembolsan al salir). Las compras deben estar **accesibles** por si aduanas las revisa. Suma 30–45 min. Ver [[Vuelos ANA]].
 - **15:50**: cierra el mostrador de ANA (límite duro).

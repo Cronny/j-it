@@ -11,17 +11,19 @@
 | ---------------------- | ----------: | --------------------------------------------------------------------- |
 | Vuelos RT (2 pax)      |  **80,880** | ✅ **Comprado** — ANA NH179/NH180 directo, tarifa Value Plus (clase K) |
 | Hospedaje (14 noches)  |  **29,918** | ✅ **Reservado, cifra real** — 8,082 bajo lo presupuestado. Ver [[Hoteles]] |
-| Transporte interciudad |       6,500 | Shinkansen Tokio↔Kioto/Osaka (boletos sueltos)                        |
+| Transporte interciudad | **~12,200** | ✅ **Comprado** — SmartEX ¥65,280 (17 dic Green + 24 dic) + Kansai-Hiroshima Pass 4,185.64. Ver [[Shinkansen]] |
 | Transporte local       |       3,500 | IC card y pases de metro/bus                                          |
-| Traslados aeropuerto   |       2,500 | Skyliner NRT↔Tokio (2 pax)                                            |
-| Envío de equipaje      |         500 | 🔽 Llegan con **1 maleta**: el ta‑q‑bin deja de ser necesario. Queda solo como respaldo |
+| Traslados aeropuerto   |  **~1,500** | ✅ **Comprado** — Skyliner ida y vuelta + Tokyo Subway 72 h, ¥12,200 (2 pax). Ver [[Transporte]] |
+| Envío de equipaje      |         600 | Salen con **1 maleta c/u**; las **2 maletas nuevas** van por ta‑q‑bin Osaka→Tokio (Día 12, ~¥5,000) |
 | Comida                 |      16,000 | ~535 por persona/día promedio                                         |
 | Actividades            |       5,000 | Atracciones + eventos navideños                                       |
 | Conectividad           |   **2,012** | ✅ **Contratado** — eSIM Holafly                                       |
 | Seguro de viaje        |   **4,913** | ✅ **Contratado** — IATI                                               |
-| Maleta extra           |   600–1,800 | 🆕 Se compra en Japón (Don Quijote). Ver [[Tiendas a revisar]]         |
+| Maletas extra (2)      | 1,200–3,600 | 🆕 **Una por persona**, se compran en Japón (Don Quijote). Ver [[Tiendas a revisar]] |
 | Misceláneo             |         500 | Calentadores (kairo), emergencias                                     |
 | **Total**              | **156,880** | ⚠️ **+36,880 sobre el objetivo de 120,000**                           |
+
+> 🔄 **Actualización 10 dic 2026**: **Skyliner + metro 72 h comprado** (¥12,200, ~1,500 MXN; −1,000 contra los 2,500 estimados para traslados, y ya incluye parte del transporte local) y **Kansai-Hiroshima Pass comprado** (4,185.64 MXN). Shinkansen del 17 (Green, ¥36,640) y 24 (¥28,640) **comprados**: ~8,000 MXN. Transporte interciudad total **~12,200** (+5,700 sobre los 6,500 originales, por Hiroshima y el Green).
 
 > 🔄 **Actualización dic 2026**: conectividad (**Holafly, 2,012**) y seguro (**IATI, 4,913**) ya contratados — **+4,425** sobre lo estimado (1,000 + 1,500). Con eso el total de la nota de septiembre sube de ~153,800 a **~158,200**.
 
@@ -57,8 +59,8 @@ Detalles operativos completos en [[Vuelos ANA]].
 | Concepto                                  | Estimado MXN | Nota                                            |
 | ----------------------------------------- | -----------: | ----------------------------------------------- |
 | Traslado al AICM, madrugada del 11 dic    |      400–800 | Taxi de app; no hay Metro a las 02:30           |
-| Skyliner NRT ↔ Tokio, 2 pax ida y vuelta  |       ~1,250 | ¥10,300 total (¥2,580 por persona por trayecto) |
-| Ta‑q‑bin entre ciudades (opcional)        |       ~1,500 | ¥2,000–2,500 por maleta, por tramo              |
+| Skyliner NRT ↔ Tokio + metro 72 h, 2 pax  |   **~1,500** | ✅ Comprado: ¥12,200 total (¥6,100 c/u, combo con Tokyo Subway Ticket) |
+| Ta‑q‑bin Osaka → Tokio (2 maletas nuevas) |         ~600 | ¥2,300–2,630 por maleta, solo el Día 12         |
 
 > 💡 **Ahorro ya logrado**: al ser vuelo directo desaparecen los costos de la estrategia híbrida que se había analizado (posicionamiento a un hub de EE. UU., hotel de conexión, re‑documentación de equipaje). El análisis histórico quedó archivado en [[Transporte]].
 
@@ -87,6 +89,8 @@ Presupuestado: **38,000 MXN** (~2,714/noche). ✅ **Alojamiento completo — las
 
 - Tokio → Kioto → Osaka → Tokio: boletos sueltos suelen ser más baratos que JR Pass para este patrón.
 - Estimación: ~6,000 MXN total (los 4 tramos entre ambos viajeros, reservando asientos estándar y comprando con anticipación si aplica).
+- ✅ **Kansai-Hiroshima Area Pass** (Hiroshima + JR de Kansai, 19–23 dic): **4,185.64 MXN** los dos, pagado el 6 dic 2026. Ver [[Shinkansen]].
+- ✅ **SmartEX comprados** (10 dic): Tokio→Kioto 17 dic en **Green** ¥36,640 y Shin-Osaka→Tokio 24 dic ¥28,640 → **¥65,280 (~8,000 MXN)**.
 
 ### Transporte local
 
@@ -168,7 +172,7 @@ Ordenadas por impacto. El hospedaje es la única partida con músculo real: **38
 | **Bajar hospedaje a ~2,000 MXN/noche** (business hotels en Ueno/Ikebukuro/Shin‑Osaka en vez de zonas premium) | **~9,800** | Menor, si se prioriza cercanía a estación. Además Ueno conviene por el Skyliner |
 | **Comida: bajar de 535 a ~420 por persona/día** (más konbini y cadenas, cenas selectivas) | ~7,000 | Bajo — comer barato en Japón se come muy bien |
 | **Saltar USJ** (Día 12) y hacer Kobe/Himeji en su lugar | ~3,500 | Kobe Luminarie en diciembre es excelente sustituto |
-| **Sin ta‑q‑bin entre bases** (ya aplicado: llegan con 1 maleta) | ~1,000 | Ninguno |
+| **Ta‑q‑bin solo en un tramo** (ya aplicado: Osaka→Tokio con las 2 maletas nuevas) | ~900 | Ninguno |
 | **Una excursión lejana menos** (Nikkō/Hakone → actividad en ciudad) | 2,000–3,000 | Se pierde el Fuji nevado |
 | **Reducir de 15 a 13 días** *(no aplica: los vuelos ya están comprados)* | — | ❌ Descartado |
 

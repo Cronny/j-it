@@ -49,36 +49,36 @@
 - [x] **Kioto 17–21 dic reservado** — Mitsui Garden Kyoto Shijo, 5,503.71 MXN / 4 noches
 - [x] **ALOJAMIENTO COMPLETO** — 14 noches, 29,918.39 MXN (8,082 bajo presupuesto)
 - [x] **Registrar el sorteo del Museo Nintendo — la ventana es SEPTIEMBRE 2026** (3 meses antes; resultados 1 oct). Requiere cuenta Nintendo. Ver [[Museos]]
-- [x] ~~Museo Ghibli~~ — ❌ no se consiguieron boletos; la mañana del Día 3 queda libre
-- [x] **teamLab Planets** — ✅ mar 15 dic, 08:00
-- [x] **Museo Nintendo** — ✅ dom 20 dic, entrada 14:00〜14:30
+- [x] ~~Museo Ghibli~~ —  no se consiguieron boletos; la mañana del Día 3 queda libre
+- [x] **teamLab Planets** —  mar 15 dic, 08:00
+- [x] **Museo Nintendo** —  dom 20 dic, entrada 14:00〜14:30
 - [ ] Reservar restaurantes populares
 - [ ] Reservar y decidir cena *Navidad*
-- [x] Definir conectividad — ✅ **eSIM Holafly**
+- [x] Definir conectividad —  **eSIM Holafly**
 - [ ] Verificar requisitos de entrada para pasaporte mexicano
 - [ ] **Registrar Visit Japan Web** (QR de migración y aduanas, ambos viajeros)
-- [x] Estrategia de equipaje — **llegar con 1 maleta, comprar la 2ª en Japón**; sin ta‑q‑bin entre bases
+- [x] Estrategia de equipaje — **1 maleta cada quien a la ida, cada quien compra otra en Japón (vuelven con 4)**; ta‑q‑bin solo Osaka→Tokio
 - [ ]  Plan de compras y trámite tax‑free — ver [[Tiendas a revisar]]
-- [x] Comprar seguro de viaje — ✅ **IATI**
+- [x] Comprar seguro de viaje — **IATI**
 - [ ] Plan de efectivo y tarjetas sin comisiones por FX — ver [[Dinero y Tarjetas]]
 
 ## Planeador de presupuesto
 
 Estimado en MXN; se refina en la nota dedicada [[Presupuesto]].
 
-| Categoría              | Notas                                              | Est. MXN    |
-| ---------------------- | -------------------------------------------------- | ----------- |
-| Vuelos (redondo)       | ✅ MEX ↔ NRT directo, ANA Value Plus (**comprado**) | **80,880**  |
-| Hospedaje              | Promedio por noche × noches                        | 29,918.39   |
-| Transporte interciudad | Shinkansen/JR Pass vs boletos individuales         | Por definir |
-| Transporte local       | Recargas tarjeta IC, pases de metro                | Por definir |
-| Traslados aeropuerto   | Taxi al AICM (madrugada) + Skyliner NRT↔Tokio      | Por definir |
-| Actividades            | Atracciones, tours, parques                        | Por definir |
-| Comida                 | Comidas diarias, snacks, bebidas                   | Por definir |
-| Conectividad           | ✅ eSIM **Holafly** (contratada)                   | 2012.1      |
-| Seguro de viaje        | ✅ **IATI** (contratado)                           | 4913.26     |
-| Varios                 | Recuerdos, lockers, contingencias                  | Por definir |
-| Total                  |                                                    |             |
+| Categoría              | Notas                                            | Est. MXN    |
+| ---------------------- | ------------------------------------------------ | ----------- |
+| Vuelos (redondo)       | MEX ↔ NRT directo, ANA Value Plus (**comprado**) | **80,880**  |
+| Hospedaje              | Promedio por noche × noches                      | 29,918.39   |
+| Transporte interciudad | Shinkansen/JR Pass vs boletos individuales       | Por definir |
+| Transporte local       | Recargas tarjeta IC, pases de metro              | Por definir |
+| Traslados aeropuerto   | Taxi al AICM (madrugada) + Skyliner NRT↔Tokio    | Por definir |
+| Actividades            | Atracciones, tours, parques                      | Por definir |
+| Comida                 | Comidas diarias, snacks, bebidas                 | Por definir |
+| Conectividad           | eSIM **Holafly** (contratada)                    | 2012.1      |
+| Seguro de viaje        | **IATI** (contratado)                            | 4913.26     |
+| Varios                 | Recuerdos, lockers, contingencias                | Por definir |
+| Total                  | /j                                               |             |
 
 ---
 
@@ -86,7 +86,7 @@ Estimado en MXN; se refina en la nota dedicada [[Presupuesto]].
 
 - **Vuelos: resuelto.** ANA **directo** MEX ↔ NRT. Ver [[Vuelos ANA]].
 - **Llegada por Narita** (no Haneda): del aeropuerto al centro, **Keisei Skyliner** ¥2,580 en 36–41 min a Nippori/Ueno, o **Narita Express (N'EX)** a Tokyo Station. Detalles en [[Transporte]].
-- **Llegar con 1 maleta y volver con 2**. La franquicia ANA es de 4 piezas de 23 kg entre los dos, así que sobra espacio; el límite real son los **23 kg por pieza**. El ta‑q‑bin deja de ser necesario. Ver [[Tiendas a revisar]].
+- **Llegar con 1 maleta cada quien y volver con 2 cada quien (4)**. La franquicia ANA es de 4 piezas de 23 kg entre los dos: **se usa completa**. El ta‑q‑bin solo se usa para mandar las 2 maletas nuevas de Osaka a Tokio. Ver [[Tiendas a revisar]].
 - JR Pass: Los aumentos de 2023 cambiaron la ecuación; para 7–10 días, a veces conviene más comprar tramos sueltos de Shinkansen. Evalúa en [[Transporte]].
 - Tarjetas IC: Suica/PASMO funcionan en la mayoría de ciudades y se pueden añadir a Apple/Google Wallet; útiles para metro, buses y tiendas.
 

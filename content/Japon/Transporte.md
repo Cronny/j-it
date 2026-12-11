@@ -15,10 +15,33 @@ El vuelo llega y sale de **Narita Terminal 1**. Narita está a ~60 km del centro
 | **Keisei Access Express** | ¥1,280 | 63–69 min | Asakusa, Nihombashi | El más barato con tren. Sin asiento reservado |
 | **Airport Limousine Bus** | ~¥3,600 | 80–120 min | Hoteles principales | Cómodo con maletas, pero sujeto a tráfico |
 
-**Recomendación para este viaje:** **Skyliner**, si el hotel de Tokio queda cerca de Ueno/Nippori. Es lo más rápido, va sentado y el 26 —con la maleta nueva cargada de compras— es lo menos incómodo. Presupuestar **~¥10,300 (≈ MXN 1,250)** para los dos, ida y vuelta.
+**Recomendación para este viaje:** **Skyliner**, si el hotel de Tokio queda cerca de Ueno/Nippori. Es lo más rápido, va sentado y el 26 —con las maletas nuevas cargadas de compras— es lo menos incómodo (van **4 maletas**, dos por persona). Presupuestar **~¥10,300 (≈ MXN 1,250)** para los dos, ida y vuelta.
+
+### ✅ Comprado: Skyliner ida y vuelta + Tokyo Subway Ticket 72 h
+
+- **Comprado** el 10 dic 2026 en el sitio de Keisei (e-ticket). **¥12,200** los dos (¥6,100 c/u, ~1,500 MXN). Fecha de viaje: **12 dic**, estación **Narita Airport Terminal 1**.
+- Nombre de ella registrado como **N1 N2 AC** (no cupo el segundo apellido). Si preguntan, mostrar el pasaporte.
+- Llevar **captura del QR / voucher** (sin depender de datos) y **una copia impresa** en la carpeta de documentos.
+
+**Canje al llegar (sáb 12 dic)**
+1. Salir de migración y aduana en la **T1** y bajar al **B1** (estación del tren).
+2. En la **taquilla del Skyliner** (Skyliner Ticket Counter) mostrar el voucher y **los dos pasaportes**. Solo se canjea en el aeropuerto, no en Ueno.
+3. Les dan: el **Skyliner de ida** con tren y asientos asignados, el **boleto o vale de regreso** y **2 tarjetas del Tokyo Subway Ticket**.
+4. Bajarse en **Keisei Ueno**, la última parada (no en Nippori). Al Hotel Sardonyx son ~8 min a pie.
+5. **Guardar bien el boleto de regreso** hasta el 26.
+
+**Tokyo Subway Ticket (72 h)**
+- **No usarlo el 12.** Las 72 h empiezan la **primera vez que pasa por un torniquete**: estrenarlo el **13 en la mañana**. Vale hasta la misma hora del 16 (cubre Ueno → Asakusa para ir a Nikkō).
+- Cubre **Tokyo Metro y Toei**. **No** cubre JR (Yamanote), la Yurikamome a teamLab ni Tobu: para esos, la Suica.
+- Tarjeta y Suica son independientes: en el metro meter la tarjeta del pase, no tocar con la Suica.
+
+**Regreso (sáb 26 dic)**
+1. **Apartar el tren de regreso con anticipación** en la **taquilla del Skyliner en Keisei Ueno**, de preferencia el **25** (sábado después de Navidad, va lleno). Con el boleto de regreso y los pasaportes, pedir un Skyliner de **~11:30–11:45**.
+2. **11:00** check-out en Mitsui Garden Ueno y caminar a **Keisei Ueno** con las 4 maletas. Mejor llegar al andén 15 min antes.
+3. El Skyliner para en Nippori, Narita T2·3 y **termina en Narita Terminal 1**: bajarse en la **última parada**, no en T2·3.
+4. Llegan a la T1 **~12:30**. De ahí, tax-free y documentar (ver [[Itinerario]], Día 15).
 
 - Horario de salidas desde Narita: **07:23 – 23:00**. El vuelo aterriza a las 11:40, sin problema.
-- Se puede comprar en el aeropuerto o en línea con descuento anticipado.
 - 📦 Alternativa: enviar las maletas por **ta‑q‑bin** desde el aeropuerto al hotel (~¥2,000–3,000 por maleta) y viajar ligero en tren. Ver sección 5.
 
 ## 2) Tarjetas IC (Suica / PASMO) 💳
@@ -57,7 +80,7 @@ El itinerario es **Tokio → Kioto → Osaka → Tokio**, con una excursión des
 
 ## 5) Envío de equipaje — Ta‑Q‑Bin 📦
 
-⚠️ **Ya no es estrategia central**: llegan con **1 maleta** (ver [[Vuelos ANA]]). Pero sigue siendo útil en un tramo concreto, y conviene saber cómo funciona.
+⚠️ **No es estrategia central**: llegan con **1 maleta cada quien** (ver [[Vuelos ANA]]). Pero sigue siendo útil en un tramo concreto, y conviene saber cómo funciona.
 
 ### Cómo funciona el ta‑q‑bin (takkyubin)
 
@@ -87,15 +110,15 @@ Para mandar una maleta al siguiente hotel hay que darle a recepción:
 
 | Tramo | Día | ¿Hace falta? |
 |---|---|---|
-| Tokio → Kioto | 6 (17 dic) | ❌ **No.** 1 maleta y 2 mochilas van cómodas en el Shinkansen |
-| Kioto → Osaka | 10 (21 dic) | ❌ **No.** Tramo corto y siguen con 1 maleta |
-| **Osaka → Tokio** | **13 (24 dic)** | ✅ **Aquí sí conviene.** Para entonces ya existe la **segunda maleta** comprada en Osaka, llena de compras |
+| Tokio → Kioto | 6 (17 dic) | ❌ **No.** 2 maletas (una c/u) y 2 mochilas van cómodas en el Shinkansen |
+| Kioto → Osaka | 10 (21 dic) | ❌ **No.** Tramo corto y siguen con 1 maleta c/u |
+| **Osaka → Tokio** | **13 (24 dic)** | ✅ **Aquí sí.** Para entonces ya existen las **2 maletas nuevas** (una por persona) compradas en Osaka: 4 en total |
 | Tokio → Narita | 15 (26 dic) | ❌ **No, y es importante que no.** Ver abajo |
 
-**El tramo del Día 13** es el único con dos maletas. Opciones:
+**El tramo del Día 13** es el único con dos maletas por persona. Plan:
 
-- **Mandarla el Día 12 (23 dic)** desde la recepción del Cross Hotel al Mitsui Garden Ueno → llega el 24, el mismo día que ustedes. ~¥2,500.
-- **O simplemente llevarla**: dos personas con una maleta cada una en el Shinkansen es perfectamente manejable. El ta‑q‑bin aquí es comodidad, no necesidad.
+- **Mandar las 2 maletas nuevas el Día 12 (23 dic)** desde la recepción del Cross Hotel al Mitsui Garden Ueno → llegan el 24, el mismo día que ustedes. ~¥5,000 las dos.
+- Viajar en el Shinkansen con **una maleta cada quien**. Llevar las 4 (dos por persona) en Shinkansen + metro en Nochebuena sería muy incómodo, así que aquí el ta‑q‑bin sí hace falta.
 
 ⚠️ **Si la mandan, verifiquen que ninguna maleta pase de 160 cm lineales.** El límite de ANA es 158 cm, así que deberían estar justo por debajo — pero mídanlas.
 
@@ -117,7 +140,8 @@ Y el aviso de temporada que ya estaba: ⚠️ **en diciembre el ta‑q‑bin se 
 ## Checklist de transporte
 
 - [ ] Añadir Suica/PASMO a Apple/Google Wallet **antes de viajar**
-- [ ] Decidir Skyliner vs. N'EX según ubicación del hotel en Tokio
+- [x] Skyliner ida y vuelta + Tokyo Subway 72 h — comprado, ¥12,200 los dos
+- [ ] Apartar el Skyliner de regreso en Keisei Ueno (25 dic)
 - [ ] Comprar/reservar los 2 tramos de Shinkansen (Tokio↔Kioto y Osaka→Tokio) con anticipación
 - [ ] **Medir las maletas** (¿alguna pasa de 160 cm lineales?)
 - [ ] Decidir estrategia ta‑q‑bin para los Días 6 y 13
