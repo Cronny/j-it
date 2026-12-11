@@ -16,6 +16,7 @@
 
 ## Navegación
 
+- [[Dia de viaje - CDMX a Ueno]] — ✈️ guía paso a paso del 11–12 dic: aeropuerto, vuelo, Narita y Skyliner a Ueno
 - [[Vuelos ANA]] — boletos comprados, franquicia de equipaje y logística de aeropuerto ️
 - [[Ciudades y Rutas]] — guía de ciudades con atracciones, transporte y propuestas de ruta
 - [[Itinerario]] — ruta día por día, lugares y tiempos
