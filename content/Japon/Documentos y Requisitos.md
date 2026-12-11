@@ -45,7 +45,7 @@ Trámite en línea **gratuito** que genera el **QR unificado de migración y adu
 - [ ] Pasaporte vigente (≥ 6 meses al 26 de diciembre de 2026)
 - [ ] Itinerario y direcciones de hoteles
 - [x] **Boletos de regreso/salida de Japón** — ✅ NH180 del 26 dic; es justo el comprobante que migración puede pedir
-- [ ] **Visit Japan Web registrado** (ambos viajeros) y QR guardados como captura
+- [x] **Visit Japan Web registrado** ✅ (ambos viajeros) y QR guardados como captura
 - [ ] Comprobantes de fondos/fondos disponibles
 - [x] Seguro de viaje con cobertura médica — ✅ IATI
 - [ ] Copia digital y física de la confirmación del vuelo (localizador ANA)

@@ -203,9 +203,9 @@ Pero la clase **K** es económica con descuento, así que no acumula el 100%
 
 ### Última semana
 
-- [ ] **Registrar Visit Japan Web** (ambos viajeros, ≥6 h antes de aterrizar) y guardar los QR como captura de pantalla
+- [x] **Registrar Visit Japan Web** ✅ (ambos viajeros, ≥6 h antes de aterrizar) y guardar los QR como captura de pantalla
 - [ ] Verificar el horario de NH179 y NH180 por si hubo ajuste
-- [ ] **Check-in en línea: jue 10 dic, 06:15** (24 h antes)
+- [x] **Check-in en línea: jue 10 dic, 06:15** ✅ (24 h antes)
 - [ ] Pesar y medir cada maleta (≤23 kg)
 - [ ] Power banks y baterías → **cabina**
 - [ ] Foto de cada maleta y su contenido

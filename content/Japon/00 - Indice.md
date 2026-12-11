@@ -53,10 +53,10 @@
 - [x] **teamLab Planets** —  mar 15 dic, 08:00
 - [x] **Museo Nintendo** —  dom 20 dic, entrada 14:00〜14:30
 - [ ] Reservar restaurantes populares
-- [ ] Reservar y decidir cena *Navidad*
+- [x] Reservar y decidir cena *Navidad* — ✅ Nakajima, 24 dic 19:00
 - [x] Definir conectividad —  **eSIM Holafly**
 - [ ] Verificar requisitos de entrada para pasaporte mexicano
-- [ ] **Registrar Visit Japan Web** (QR de migración y aduanas, ambos viajeros)
+- [x] **Registrar Visit Japan Web** ✅ (QR de migración y aduanas, ambos viajeros)
 - [x] Estrategia de equipaje — **1 maleta cada quien a la ida, cada quien compra otra en Japón (vuelven con 4)**; ta‑q‑bin solo Osaka→Tokio
 - [ ]  Plan de compras y trámite tax‑free — ver [[Tiendas a revisar]]
 - [x] Comprar seguro de viaje — **IATI**

@@ -83,7 +83,7 @@
 - [ ] USJ (con Express Pass si es fin de semana) — ⚠️ Temporada alta, reservar ASAP
 - [ ] Disney (parque elegido) — ⚠️ Navidad = muy concurrido, comprar boletos pronto
 - [ ] Kobe Luminarie — verificar fechas exactas y horarios
-- [ ] Restaurante Nochebuena (24 dic) — tradición japonesa, reservar con anticipación
+- [x] Restaurante Nochebuena (24 dic) — ✅ Nakajima, 19:00 — tradición japonesa, reservar con anticipación
 
 ## Referencias
 

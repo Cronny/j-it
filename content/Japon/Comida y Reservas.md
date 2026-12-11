@@ -130,7 +130,7 @@ Museo abierto en octubre de 2024 en la antigua planta Uji de Nintendo. Combina m
 - [x] **Museo Nintendo** — ✅ comprado (dom 20 dic, 14:00〜14:30)
 - [x] **teamLab Planets** — ✅ comprado (mar 15 dic, 08:00)
 - [ ] Restaurantes objetivo (3–5), horario y rango de precio
-- [ ] **Reserva cena Nochebuena (24 dic)** — prioridad alta
+- [x] **Reserva cena Nochebuena (24 dic)** — ✅ Nakajima, 19:00, 1,700 MXN por persona
 - [ ] Probar nabe/oden/sukiyaki al menos una vez
 - [ ] Backups por si no hay cupo
 

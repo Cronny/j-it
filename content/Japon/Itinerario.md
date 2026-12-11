@@ -201,7 +201,9 @@
 - **Bloque de compras.** Llegan a Tokyo Station: los **niveles subterráneos** (Pokémon, Ghibli, Harry Potter, Character Street) están ahí mismo, y Ginza queda a la mano. Ver [[Tiendas a revisar]].
 - Si el Día 4 se fue en teamLab, la iluminación de **Marunouchi Naka‑dori** se ve perfecto esta noche — Nochebuena es la mejor noche posible para verla.
 - **Nochebuena en Japón**
-#### Nochebuena (Pendiente elegir)
+#### Nochebuena ✅ Reservado: **Nakajima, 19:00** (1,700 MXN por persona)
+
+Otras opciones que se consideraron:
 - Sushi Koshikawa (Revisar en )
 - HALAL WAGYU RAMEN & BEEF CUTLET SHUNPUDOU
 - Ebisu Sushi Hatsume (Solo 2 horas de comer, Menu raro)
